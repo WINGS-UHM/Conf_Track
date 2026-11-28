@@ -1429,19 +1429,6 @@
     "link": "https://www.usenix.org/conference/usenixsecurity26"
   },
   {
-    "name": "CCC 2027",
-    "sub": [
-      "Computing Theory"
-    ],
-    "Location": "Seattle, Washington, USA",
-    "Start Date": "Jul 19 2027",
-    "End Date": "Jul 22 2027",
-    "Abstract Deadline": "",
-    "Submission Deadline": "2026-02-06T23:59:59-12:00",
-    "Notification": "",
-    "link": "https://computationalcomplexity.org/"
-  },
-  {
     "name": "ICALP 2026",
     "sub": [
       "Computing Theory"
@@ -8351,7 +8338,7 @@
     ],
     "Location": "Huntington Beach, CA, USA",
     "Start Date": "Jun 13 2027",
-    "End Date": "Jun 19 2027",
+    "End Date": "Jun 18 2027",
     "Abstract Deadline": "2026-10-10T23:59:59-12:00",
     "Submission Deadline": "2026-10-17T23:59:59-12:00",
     "Notification": "",
@@ -9174,19 +9161,6 @@
     "link": "https://www.esann.org/"
   },
   {
-    "name": "CCFL 2027",
-    "sub": [
-      "Security & Privacy"
-    ],
-    "Location": "Al Khobar, Saudi Arabia",
-    "Start Date": "Feb 02 2027",
-    "End Date": "",
-    "Abstract Deadline": "",
-    "Submission Deadline": "Nov 27 2026",
-    "Notification": "",
-    "link": ""
-  },
-  {
     "name": "TrustSecAI 2027",
     "sub": [
       "Security & Privacy"
@@ -9395,6 +9369,19 @@
     "Submission Deadline": "2026-11-30T23:59:59-12:00",
     "Notification": "",
     "link": "https://petsymposium.org/cfp26.php"
+  },
+  {
+    "name": "CCFL 2027",
+    "sub": [
+      "Security & Privacy"
+    ],
+    "Location": "Al Khobar, Saudi Arabia",
+    "Start Date": "Feb 02 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Dec 02 2026",
+    "Notification": "",
+    "link": ""
   },
   {
     "name": "CVC 2027 - Round 1",
@@ -10961,6 +10948,19 @@
     "Submission Deadline": "2027-02-04T23:59:59-12:00",
     "Notification": "",
     "link": "https://www.usenix.org/conference/sais27"
+  },
+  {
+    "name": "CCC 2027",
+    "sub": [
+      "Computing Theory"
+    ],
+    "Location": "Seattle, Washington, USA",
+    "Start Date": "Jul 19 2027",
+    "End Date": "Jul 22 2027",
+    "Abstract Deadline": "",
+    "Submission Deadline": "2027-02-05T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://computationalcomplexity.org/"
   },
   {
     "name": "GI 2027",
