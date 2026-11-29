@@ -2179,19 +2179,6 @@
     "link": ""
   },
   {
-    "name": "SAT 2026",
-    "sub": [
-      "Computing Theory"
-    ],
-    "Location": "Lisbon, Portugal",
-    "Start Date": "Jul 20 2026",
-    "End Date": "Jul 23 2026",
-    "Abstract Deadline": "2026-03-02T23:59:59-12:00",
-    "Submission Deadline": "2026-03-10T23:59:59-12:00",
-    "Notification": "",
-    "link": "https://satisfiability.org/SAT26/"
-  },
-  {
     "name": "APNet 2026",
     "sub": [
       "Network System"
@@ -9267,6 +9254,19 @@
     "link": "https://mcsoc-forum.org"
   },
   {
+    "name": "IPCRC-26",
+    "sub": [
+      "Security & Privacy"
+    ],
+    "Location": "Kitwe, Zambia",
+    "Start Date": "Dec 03 2026",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Nov 30 2026",
+    "Notification": "",
+    "link": ""
+  },
+  {
     "name": "RSDHA 2027",
     "sub": [
       "Wireless/Communication"
@@ -9907,6 +9907,19 @@
     "link": ""
   },
   {
+    "name": "QSys2027",
+    "sub": [
+      "Wireless/Communication"
+    ],
+    "Location": "Dallas Fort-Worth, Texas, United States",
+    "Start Date": "May 24 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Dec 20 2026",
+    "Notification": "",
+    "link": ""
+  },
+  {
     "name": "MIPRO 2027",
     "sub": [
       "Security & Privacy"
@@ -10017,6 +10030,19 @@
     ],
     "Location": "Beijing, China",
     "Start Date": "Apr 16 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Dec 30 2026",
+    "Notification": "",
+    "link": ""
+  },
+  {
+    "name": "ICECRF-2027",
+    "sub": [
+      "Security & Privacy"
+    ],
+    "Location": "Gwalior, India",
+    "Start Date": "Jan 29 2027",
     "End Date": "",
     "Abstract Deadline": "",
     "Submission Deadline": "Dec 30 2026",
@@ -11134,6 +11160,19 @@
     "link": ""
   },
   {
+    "name": "SAT 2026",
+    "sub": [
+      "Computing Theory"
+    ],
+    "Location": "Barcelona, Spain",
+    "Start Date": "Jul 05 2027",
+    "End Date": "Jul 09 2027",
+    "Abstract Deadline": "2027-02-15T23:59:59-12:00",
+    "Submission Deadline": "2027-02-22T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://satisfiability.org/SAT26/"
+  },
+  {
     "name": "ICFP 2026",
     "sub": [
       "Software Engineering/Operating System/Programming Language Design"
@@ -11200,6 +11239,19 @@
     "link": "https://ewh.ieee.org/conf/stem"
   },
   {
+    "name": "ICCBD 2027",
+    "sub": [
+      "Network System"
+    ],
+    "Location": "Chongqing, China",
+    "Start Date": "Sep 10 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Mar 01 2027",
+    "Notification": "",
+    "link": ""
+  },
+  {
     "name": "IEEE CEC 2026",
     "sub": [
       "Artificial Intelligence"
@@ -11237,6 +11289,19 @@
     "Submission Deadline": "2027-03-01T17:00:00+00:00",
     "Notification": "",
     "link": "https://www.vldb.org/2026/"
+  },
+  {
+    "name": "CRIE 2027",
+    "sub": [
+      "Security & Privacy"
+    ],
+    "Location": "Skopje, North Macedonia",
+    "Start Date": "Jun 21 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Mar 02 2027",
+    "Notification": "",
+    "link": ""
   },
   {
     "name": "VLDB 2026",
