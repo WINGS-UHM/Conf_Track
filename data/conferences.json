@@ -9319,19 +9319,6 @@
     "link": ""
   },
   {
-    "name": "SECON 2027 - Acceptance results: February 15 (date-only; AoE end-of-day default converted to UTC-5).",
-    "sub": [
-      "Network System"
-    ],
-    "Location": "Lisbon, Portugal",
-    "Start Date": "May 05 2027",
-    "End Date": "May 07 2027",
-    "Abstract Deadline": "",
-    "Submission Deadline": "2026-11-30T23:59:59-05:00",
-    "Notification": "",
-    "link": "https://secon2027.ieee-secon.org/"
-  },
-  {
     "name": "ACISP 2026 - 1st round Deadline",
     "sub": [
       "Network and System Security"
@@ -9959,6 +9946,19 @@
     "link": "https://gmp2026.kma.zcu.cz/"
   },
   {
+    "name": "SECON 2027 - Acceptance results: February 15 (date-only; AoE end-of-day default converted to UTC-5).",
+    "sub": [
+      "Network System"
+    ],
+    "Location": "Lisbon, Portugal",
+    "Start Date": "May 05 2027",
+    "End Date": "May 07 2027",
+    "Abstract Deadline": "",
+    "Submission Deadline": "2026-12-22T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://secon2027.ieee-secon.org/"
+  },
+  {
     "name": "COLING 2027 - Commitment deadline for long and short research papers reviewed by ARR",
     "sub": [
       "Artificial Intelligence"
@@ -10046,19 +10046,6 @@
     "End Date": "",
     "Abstract Deadline": "",
     "Submission Deadline": "Dec 30 2026",
-    "Notification": "",
-    "link": ""
-  },
-  {
-    "name": "Cyber Science 2027",
-    "sub": [
-      "Security & Privacy"
-    ],
-    "Location": "London, UK",
-    "Start Date": "Jun 16 2027",
-    "End Date": "",
-    "Abstract Deadline": "",
-    "Submission Deadline": "Dec 31 2026",
     "Notification": "",
     "link": ""
   },
@@ -11093,6 +11080,19 @@
     "Submission Deadline": "2027-02-12T23:59:59-12:00",
     "Notification": "",
     "link": "https://www.sacmat.org/2027/"
+  },
+  {
+    "name": "Cyber Science 2027",
+    "sub": [
+      "Security & Privacy"
+    ],
+    "Location": "London, UK",
+    "Start Date": "Jun 21 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Feb 15 2027",
+    "Notification": "",
+    "link": ""
   },
   {
     "name": "MobileHCI 2027",
