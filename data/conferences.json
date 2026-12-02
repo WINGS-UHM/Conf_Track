@@ -1821,19 +1821,6 @@
     "link": ""
   },
   {
-    "name": "MICCAI 2026",
-    "sub": [
-      "Interdiscipline/Mixture/Emerging"
-    ],
-    "Location": "São Paulo, Brazil",
-    "Start Date": "Oct 16 2028",
-    "End Date": "Oct 20 2028",
-    "Abstract Deadline": "2026-02-12T23:59:59-08:00",
-    "Submission Deadline": "2026-02-26T23:59:59-08:00",
-    "Notification": "",
-    "link": "https://conferences.miccai.org/2026/en/IMPORTANT-DATES.html"
-  },
-  {
     "name": "ICICS2026",
     "sub": [
       "Wireless/Communication",
@@ -2301,8 +2288,8 @@
       "Graphics"
     ],
     "Location": "Kobe, Japan",
-    "Start Date": "Oct 07 2026",
-    "End Date": "Oct 09 2026",
+    "Start Date": "Oct 11 2027",
+    "End Date": "Oct 15 2027",
     "Abstract Deadline": "2026-03-09T23:59:59-12:00",
     "Submission Deadline": "2026-03-16T23:59:59-12:00",
     "Notification": "",
@@ -9189,32 +9176,6 @@
     "link": ""
   },
   {
-    "name": "HPCAsia-RSDHA 2027",
-    "sub": [
-      "Wireless/Communication"
-    ],
-    "Location": "Seoul, South Korea",
-    "Start Date": "Feb 19 2027",
-    "End Date": "",
-    "Abstract Deadline": "",
-    "Submission Deadline": "Nov 30 2026",
-    "Notification": "",
-    "link": ""
-  },
-  {
-    "name": "ICA India 2027",
-    "sub": [
-      "Wireless/Communication"
-    ],
-    "Location": "Bengaluru, India",
-    "Start Date": "Jan 21 2027",
-    "End Date": "",
-    "Abstract Deadline": "",
-    "Submission Deadline": "Nov 30 2026",
-    "Notification": "",
-    "link": ""
-  },
-  {
     "name": "icABCD2027",
     "sub": [
       "Wireless/Communication"
@@ -9276,32 +9237,6 @@
     "End Date": "",
     "Abstract Deadline": "",
     "Submission Deadline": "Nov 30 2026",
-    "Notification": "",
-    "link": ""
-  },
-  {
-    "name": "‎‎ICBDAIA27",
-    "sub": [
-      "Security & Privacy"
-    ],
-    "Location": "Sofia, Bulgaria",
-    "Start Date": "Apr 21 2027",
-    "End Date": "",
-    "Abstract Deadline": "",
-    "Submission Deadline": "Nov 30 2026",
-    "Notification": "",
-    "link": ""
-  },
-  {
-    "name": "EAI GOODTECHS 2027",
-    "sub": [
-      "Security & Privacy"
-    ],
-    "Location": "Heraklion, Greece",
-    "Start Date": "Apr 22 2027",
-    "End Date": "",
-    "Abstract Deadline": "",
-    "Submission Deadline": "Dec 01 2026",
     "Notification": "",
     "link": ""
   },
@@ -9607,6 +9542,19 @@
     "link": "https://cpal.cc/"
   },
   {
+    "name": "HPCAsia-RSDHA 2027",
+    "sub": [
+      "Wireless/Communication"
+    ],
+    "Location": "Seoul, South Korea",
+    "Start Date": "Feb 19 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Dec 07 2026",
+    "Notification": "",
+    "link": ""
+  },
+  {
     "name": "SAND 2027",
     "sub": [
       "Network System"
@@ -9696,6 +9644,19 @@
     "Submission Deadline": "2026-12-08T23:59:59-12:00",
     "Notification": "",
     "link": "https://www.ccgrid2026.org/"
+  },
+  {
+    "name": "ICA India 2027",
+    "sub": [
+      "Wireless/Communication"
+    ],
+    "Location": "Bengaluru, India",
+    "Start Date": "Jan 21 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Dec 10 2026",
+    "Notification": "",
+    "link": ""
   },
   {
     "name": "ICBDA2027",
@@ -9796,6 +9757,19 @@
     ],
     "Location": "Kolkata, India",
     "Start Date": "Feb 05 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Dec 15 2026",
+    "Notification": "",
+    "link": ""
+  },
+  {
+    "name": "‎‎ICBDAIA27",
+    "sub": [
+      "Security & Privacy"
+    ],
+    "Location": "Sofia, Bulgaria",
+    "Start Date": "Apr 21 2027",
     "End Date": "",
     "Abstract Deadline": "",
     "Submission Deadline": "Dec 15 2026",
@@ -10255,6 +10229,19 @@
     ],
     "Location": "Tallahassee, Florida, United States",
     "Start Date": "Apr 02 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Jan 15 2027",
+    "Notification": "",
+    "link": ""
+  },
+  {
+    "name": "EAI GOODTECHS 2027",
+    "sub": [
+      "Security & Privacy"
+    ],
+    "Location": "Heraklion, Greece",
+    "Start Date": "Apr 22 2027",
     "End Date": "",
     "Abstract Deadline": "",
     "Submission Deadline": "Jan 15 2027",
@@ -11171,6 +11158,19 @@
     "Submission Deadline": "2027-02-22T23:59:59-12:00",
     "Notification": "",
     "link": "https://satisfiability.org/SAT26/"
+  },
+  {
+    "name": "MICCAI 2026",
+    "sub": [
+      "Interdiscipline/Mixture/Emerging"
+    ],
+    "Location": "São Paulo, Brazil",
+    "Start Date": "Oct 16 2028",
+    "End Date": "Oct 20 2028",
+    "Abstract Deadline": "2027-02-11T23:59:59+00:00",
+    "Submission Deadline": "2027-02-25T23:59:59+00:00",
+    "Notification": "",
+    "link": "https://conferences.miccai.org/2026/en/IMPORTANT-DATES.html"
   },
   {
     "name": "ICFP 2026",
