@@ -2862,19 +2862,6 @@
     "link": "https://www.hotchips.org/"
   },
   {
-    "name": "SC 2026",
-    "sub": [
-      "Computer Architecture/Parallel Programming/Storage Technology"
-    ],
-    "Location": "McCormick Place, Chicago, Illinois, USA",
-    "Start Date": "Nov 16 2026",
-    "End Date": "Nov 20 2026",
-    "Abstract Deadline": "2026-04-01T23:59:59-12:00",
-    "Submission Deadline": "2026-04-08T23:59:59-12:00",
-    "Notification": "",
-    "link": "https://sc26.supercomputing.org/"
-  },
-  {
     "name": "APPT 2026",
     "sub": [
       "Computer Architecture/Parallel Programming/Storage Technology"
@@ -5083,9 +5070,9 @@
     "sub": [
       "Graphics"
     ],
-    "Location": "Singapore Management University, Singapore",
-    "Start Date": "Oct 06 2026",
-    "End Date": "Oct 09 2026",
+    "Location": "Hong Kong, China",
+    "Start Date": "Oct 10 2027",
+    "End Date": "Oct 13 2027",
     "Abstract Deadline": "2026-06-01T23:59:59-12:00",
     "Submission Deadline": "2026-06-08T23:59:59-12:00",
     "Notification": "",
@@ -9176,19 +9163,6 @@
     "link": ""
   },
   {
-    "name": "icABCD2027",
-    "sub": [
-      "Wireless/Communication"
-    ],
-    "Location": "Flic en Flac, Mauritius",
-    "Start Date": "Jul 22 2027",
-    "End Date": "",
-    "Abstract Deadline": "",
-    "Submission Deadline": "Nov 30 2026",
-    "Notification": "",
-    "link": ""
-  },
-  {
     "name": "ICMEE 2026",
     "sub": [
       "Wireless/Communication"
@@ -9306,19 +9280,6 @@
     "link": ""
   },
   {
-    "name": "CVC 2027 - Round 1",
-    "sub": [
-      "Artificial Intelligence"
-    ],
-    "Location": "Amsterdam, Netherlands",
-    "Start Date": "Apr 15 2027",
-    "End Date": "Apr 16 2027",
-    "Abstract Deadline": "",
-    "Submission Deadline": "2026-12-01T23:59:59-12:00",
-    "Notification": "",
-    "link": "https://saiconference.com/CVC"
-  },
-  {
     "name": "FSE 2026 - ToSC, Volume 2026, Issue 1 Submission deadline",
     "sub": [
       "Network and System Security"
@@ -9330,32 +9291,6 @@
     "Submission Deadline": "2026-12-01T23:59:59-12:00",
     "Notification": "",
     "link": "https://fse.iacr.org/2026/"
-  },
-  {
-    "name": "IntelliSys 2027 - Round 1",
-    "sub": [
-      "Artificial Intelligence"
-    ],
-    "Location": "Amsterdam, Netherlands",
-    "Start Date": "Sep 02 2027",
-    "End Date": "Sep 03 2027",
-    "Abstract Deadline": "",
-    "Submission Deadline": "2026-12-01T23:59:59-12:00",
-    "Notification": "",
-    "link": "https://saiconference.com/IntelliSys"
-  },
-  {
-    "name": "SAI Computing Conference 2027",
-    "sub": [
-      "Interdiscipline/Mixture/Emerging"
-    ],
-    "Location": "London, United Kingdom",
-    "Start Date": "Jul 08 2027",
-    "End Date": "Jul 09 2027",
-    "Abstract Deadline": "",
-    "Submission Deadline": "2026-12-01T23:59:59-12:00",
-    "Notification": "",
-    "link": "https://saiconference.com/Computing"
   },
   {
     "name": "WoWMoM 2026",
@@ -9790,6 +9725,19 @@
     "link": "https://icaps26.icaps-conference.org/"
   },
   {
+    "name": "CVC 2027 - Round 1",
+    "sub": [
+      "Artificial Intelligence"
+    ],
+    "Location": "Amsterdam, Netherlands",
+    "Start Date": "Apr 15 2027",
+    "End Date": "Apr 16 2027",
+    "Abstract Deadline": "",
+    "Submission Deadline": "2026-12-15T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://saiconference.com/CVC"
+  },
+  {
     "name": "ETS 2027 - Regular papers; official CFP dates. Clock 23:59:00 and timezone AoE are repository defaults, not published cutoff precision.",
     "sub": [
       "Computer Architecture/Parallel Programming/Storage Technology"
@@ -9814,6 +9762,32 @@
     "Submission Deadline": "2026-12-15T23:59:59-12:00",
     "Notification": "",
     "link": "https://icdf2c.eai-conferences.org/2027/"
+  },
+  {
+    "name": "IntelliSys 2027 - Round 1",
+    "sub": [
+      "Artificial Intelligence"
+    ],
+    "Location": "Amsterdam, Netherlands",
+    "Start Date": "Sep 02 2027",
+    "End Date": "Sep 03 2027",
+    "Abstract Deadline": "",
+    "Submission Deadline": "2026-12-15T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://saiconference.com/IntelliSys"
+  },
+  {
+    "name": "SAI Computing Conference 2027",
+    "sub": [
+      "Interdiscipline/Mixture/Emerging"
+    ],
+    "Location": "London, United Kingdom",
+    "Start Date": "Jul 08 2027",
+    "End Date": "Jul 09 2027",
+    "Abstract Deadline": "",
+    "Submission Deadline": "2026-12-15T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://saiconference.com/Computing"
   },
   {
     "name": "SEC 2027 - Full papers",
@@ -10330,6 +10304,19 @@
     "link": "https://ches.iacr.org/2026/"
   },
   {
+    "name": "FTC 2027 - Round 1",
+    "sub": [
+      "Interdiscipline/Mixture/Emerging"
+    ],
+    "Location": "Nice, France",
+    "Start Date": "Oct 14 2027",
+    "End Date": "Oct 15 2027",
+    "Abstract Deadline": "",
+    "Submission Deadline": "2027-01-15T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://saiconference.com/FTC"
+  },
+  {
     "name": "ICWSM 2026 - 3rd Full-paper Deadline",
     "sub": [
       "Computer-Human Interaction",
@@ -10730,6 +10717,19 @@
     ],
     "Location": "Ingolstadt, Germany",
     "Start Date": "Jun 14 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Jan 31 2027",
+    "Notification": "",
+    "link": ""
+  },
+  {
+    "name": "icABCD2027",
+    "sub": [
+      "Wireless/Communication"
+    ],
+    "Location": "Flic en Flac, Mauritius",
+    "Start Date": "Jul 22 2027",
     "End Date": "",
     "Abstract Deadline": "",
     "Submission Deadline": "Jan 31 2027",
@@ -11640,6 +11640,19 @@
     "Submission Deadline": "2027-03-31T23:59:59-12:00",
     "Notification": "",
     "link": "https://2026.ieeeicip.org/"
+  },
+  {
+    "name": "SC 2026",
+    "sub": [
+      "Computer Architecture/Parallel Programming/Storage Technology"
+    ],
+    "Location": "Denver, Colorado, USA",
+    "Start Date": "Nov 14 2027",
+    "End Date": "Nov 19 2027",
+    "Abstract Deadline": "2027-03-25T23:59:59-12:00",
+    "Submission Deadline": "2027-04-01T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://sc26.supercomputing.org/"
   },
   {
     "name": "AQTI' 2027",
@@ -14238,7 +14251,7 @@
       "Wireless/Communication"
     ],
     "Location": "",
-    "Start Date": "The 2nd International Conference on Emerging Systems and Advanced Technology is an international forum that aims to give researchers, scholars, and professionals a platform to share and discuss cutting-edge advancements and innovative research in the fields of applied computer science, electronics, and information technology. This conference will provide an excellent opportunity for knowledge sharing and research ideas exchange in the abovementioned disciplines for a better quality of life to meet future challenges. This conference is open to all researchers, postgraduates and post-doctoral students from all over the world. ICoESAT 2026 will be held in a hybrid format, on Nov 11-12, 2026. ICoESAT 2026 hosted by Gulf Colleges, Saudi Arabia",
+    "Start Date": "The 2nd International Conference on Emerging Systems and Advanced Technology is an international forum that aims to give researchers, scholars, and professionals a platform to share and discuss cutting-edge advancements and innovative research in the fields of applied computer science, electronics, and information technology. This conference will provide an excellent opportunity for knowledge sharing and research ideas exchange in the abovementioned disciplines for a better quality of life to meet future challenges. This conference is open to all researchers, postgraduates and post-doctoral students from all over the world. ICoESAT 2026 will be held in a hybrid format, on Dec 13 & 14, 2026. ICoESAT 2026 hosted by Gulf Colleges, Saudi Arabia",
     "End Date": "",
     "Abstract Deadline": "",
     "Submission Deadline": "",
