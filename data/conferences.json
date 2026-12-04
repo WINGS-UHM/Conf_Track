@@ -9215,19 +9215,6 @@
     "link": ""
   },
   {
-    "name": "ICEEE 2027",
-    "sub": [
-      "Wireless/Communication"
-    ],
-    "Location": "Ankara, Turkey",
-    "Start Date": "Apr 16 2027",
-    "End Date": "",
-    "Abstract Deadline": "",
-    "Submission Deadline": "Dec 01 2026",
-    "Notification": "",
-    "link": ""
-  },
-  {
     "name": "ACISP 2026 - 1st round Deadline",
     "sub": [
       "Network and System Security"
@@ -9464,19 +9451,6 @@
     "link": ""
   },
   {
-    "name": "CPAL 2026",
-    "sub": [
-      "Artificial Intelligence"
-    ],
-    "Location": "Tokyo, Japan",
-    "Start Date": "Mar 23 2027",
-    "End Date": "Mar 26 2027",
-    "Abstract Deadline": "2026-11-13T23:59:59-12:00",
-    "Submission Deadline": "2026-12-05T23:59:59-12:00",
-    "Notification": "",
-    "link": "https://cpal.cc/"
-  },
-  {
     "name": "HPCAsia-RSDHA 2027",
     "sub": [
       "Wireless/Communication"
@@ -9671,6 +9645,19 @@
     "Submission Deadline": "2026-12-11T23:59:59-12:00",
     "Notification": "",
     "link": "https://asiaccs2026.cse.iitkgp.ac.in/"
+  },
+  {
+    "name": "CPAL 2026",
+    "sub": [
+      "Artificial Intelligence"
+    ],
+    "Location": "Tokyo, Japan",
+    "Start Date": "Mar 23 2027",
+    "End Date": "Mar 26 2027",
+    "Abstract Deadline": "2026-11-13T23:59:59-12:00",
+    "Submission Deadline": "2026-12-12T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://cpal.cc/"
   },
   {
     "name": "ISCA 2027 - Main Track; rebuttal/revision period: February 16-March 8, 2027",
@@ -10230,6 +10217,19 @@
     ],
     "Location": "Tokyo, Japan",
     "Start Date": "Jul 09 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Jan 15 2027",
+    "Notification": "",
+    "link": ""
+  },
+  {
+    "name": "ICEEE 2027",
+    "sub": [
+      "Wireless/Communication"
+    ],
+    "Location": "Ankara, Turkey",
+    "Start Date": "Apr 16 2027",
     "End Date": "",
     "Abstract Deadline": "",
     "Submission Deadline": "Jan 15 2027",
