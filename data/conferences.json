@@ -3693,21 +3693,6 @@
     "link": "https://www.cgs-network.org/cgi26/"
   },
   {
-    "name": "ACM CCS - Cycle 1",
-    "sub": [
-      "Network System",
-      "Network and System Security",
-      "Uncategorized"
-    ],
-    "Location": "Atlanta, USA",
-    "Start Date": "Oct 11 2027",
-    "End Date": "Oct 15 2027",
-    "Abstract Deadline": "",
-    "Submission Deadline": "May 01 2026",
-    "Notification": "",
-    "link": "https://www.sigsac.org/ccs/CCS2027/"
-  },
-  {
     "name": "CCS 2026",
     "sub": [
       "Network System"
@@ -7236,6 +7221,19 @@
     "link": "https://www.sigmobile.org/mobicom/2027/"
   },
   {
+    "name": "DSC 2026",
+    "sub": [
+      "Database/Data Mining/Information Retrieval"
+    ],
+    "Location": "Qingdao, China",
+    "Start Date": "Nov 06 2026",
+    "End Date": "Nov 08 2026",
+    "Abstract Deadline": "",
+    "Submission Deadline": "2026-09-05T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://dsc.pcl.ac.cn/2026/"
+  },
+  {
     "name": "CICPS 2027",
     "sub": [
       "Security & Privacy",
@@ -7271,19 +7269,6 @@
     ],
     "Location": "Gandhinagar, India",
     "Start Date": "Sep 24 2026",
-    "End Date": "",
-    "Abstract Deadline": "",
-    "Submission Deadline": "Sep 10 2026",
-    "Notification": "",
-    "link": ""
-  },
-  {
-    "name": "ICSPS 2026",
-    "sub": [
-      "Wireless/Communication"
-    ],
-    "Location": "Xiamen, China",
-    "Start Date": "Oct 23 2026",
     "End Date": "",
     "Abstract Deadline": "",
     "Submission Deadline": "Sep 10 2026",
@@ -10331,6 +10316,19 @@
     "link": "https://www.icwsm.org/2026/index.html"
   },
   {
+    "name": "ICCTIRA’27",
+    "sub": [
+      "Security & Privacy"
+    ],
+    "Location": "Theni, India",
+    "Start Date": "Jan 28 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Jan 18 2027",
+    "Notification": "",
+    "link": ""
+  },
+  {
     "name": "FCCM 2026",
     "sub": [
       "Computer Architecture/Parallel Programming/Storage Technology"
@@ -10804,6 +10802,19 @@
     "link": "https://blocksys.info/2027/"
   },
   {
+    "name": "CHASE 2026",
+    "sub": [
+      "Interdiscipline/Mixture/Emerging"
+    ],
+    "Location": "Chapel Hill, NC, USA",
+    "Start Date": "Aug 04 2026",
+    "End Date": "Aug 06 2026",
+    "Abstract Deadline": "",
+    "Submission Deadline": "2027-01-31T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://conferences.computer.org/chase2026/"
+  },
+  {
     "name": "COMPSAC 2026",
     "sub": [
       "Software Engineering/Operating System/Programming Language Design"
@@ -10883,6 +10894,19 @@
     "link": "https://conferences.sigcomm.org/sigcomm/2026/"
   },
   {
+    "name": "SAFE-ML 2027",
+    "sub": [
+      "Security & Privacy"
+    ],
+    "Location": "San Sebastian, Spain",
+    "Start Date": "May 17 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Feb 04 2027",
+    "Notification": "",
+    "link": ""
+  },
+  {
     "name": "SECUTE 2027",
     "sub": [
       "Security & Privacy"
@@ -10917,6 +10941,19 @@
     ],
     "Location": "Nantong, China",
     "Start Date": "Jul 16 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Feb 05 2027",
+    "Notification": "",
+    "link": ""
+  },
+  {
+    "name": "RSSRAIL2027",
+    "sub": [
+      "Security & Privacy"
+    ],
+    "Location": "Dresden, Germany",
+    "Start Date": "Jun 02 2027",
     "End Date": "",
     "Abstract Deadline": "",
     "Submission Deadline": "Feb 05 2027",
@@ -11158,6 +11195,19 @@
     "Submission Deadline": "2027-02-22T23:59:59-12:00",
     "Notification": "",
     "link": "https://satisfiability.org/SAT26/"
+  },
+  {
+    "name": "IWPE2027",
+    "sub": [
+      "Security & Privacy"
+    ],
+    "Location": "Madrid, Spain",
+    "Start Date": "Jul 09 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Feb 25 2027",
+    "Notification": "",
+    "link": ""
   },
   {
     "name": "MICCAI 2026",
@@ -11787,6 +11837,21 @@
     "link": "https://securecomm.eai-conferences.org/2027/"
   },
   {
+    "name": "CCS 2027 - Cycle 1",
+    "sub": [
+      "Network System",
+      "Network and System Security",
+      "Uncategorized"
+    ],
+    "Location": "Atlanta, USA",
+    "Start Date": "Oct 11 2027",
+    "End Date": "Oct 15 2027",
+    "Abstract Deadline": "2027-04-12T23:59:59-12:00",
+    "Submission Deadline": "2027-04-19T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://www.sigsac.org/ccs/CCS2027/"
+  },
+  {
     "name": "CGI 2027 - Second Track: Call for papers with final publication in LNCS Book published by Springer",
     "sub": [
       "Graphics"
@@ -11875,6 +11940,32 @@
     "End Date": "",
     "Abstract Deadline": "",
     "Submission Deadline": "Apr 30 2027",
+    "Notification": "",
+    "link": ""
+  },
+  {
+    "name": "NAMSP2027",
+    "sub": [
+      "Wireless/Communication"
+    ],
+    "Location": "Sofia, Bulgaria",
+    "Start Date": "Jul 16 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Apr 30 2027",
+    "Notification": "",
+    "link": ""
+  },
+  {
+    "name": "ICSPS 2026",
+    "sub": [
+      "Wireless/Communication"
+    ],
+    "Location": "Shenzhen, China",
+    "Start Date": "Oct 22 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "May 10 2027",
     "Notification": "",
     "link": ""
   },
