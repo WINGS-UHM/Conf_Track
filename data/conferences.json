@@ -8140,8 +8140,8 @@
       "Artificial Intelligence"
     ],
     "Location": "Athens, Greece",
-    "Start Date": "Mar 09 2027",
-    "End Date": "Mar 14 2027",
+    "Start Date": "Mar 10 2027",
+    "End Date": "Mar 12 2027",
     "Abstract Deadline": "",
     "Submission Deadline": "2026-10-11T23:59:59-12:00",
     "Notification": "",
@@ -9239,19 +9239,6 @@
     "link": "https://petsymposium.org/cfp26.php"
   },
   {
-    "name": "CCFL 2027",
-    "sub": [
-      "Security & Privacy"
-    ],
-    "Location": "Al Khobar, Saudi Arabia",
-    "Start Date": "Feb 02 2027",
-    "End Date": "",
-    "Abstract Deadline": "",
-    "Submission Deadline": "Dec 02 2026",
-    "Notification": "",
-    "link": ""
-  },
-  {
     "name": "FSE 2026 - ToSC, Volume 2026, Issue 1 Submission deadline",
     "sub": [
       "Network and System Security"
@@ -9538,6 +9525,19 @@
     "Submission Deadline": "2026-12-08T23:59:59-12:00",
     "Notification": "",
     "link": "https://www.ccgrid2026.org/"
+  },
+  {
+    "name": "CCFL 2027",
+    "sub": [
+      "Security & Privacy"
+    ],
+    "Location": "Al Khobar, Saudi Arabia",
+    "Start Date": "Feb 02 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Dec 10 2026",
+    "Notification": "",
+    "link": ""
   },
   {
     "name": "ICA India 2027",
@@ -10807,8 +10807,8 @@
       "Interdiscipline/Mixture/Emerging"
     ],
     "Location": "Chapel Hill, NC, USA",
-    "Start Date": "Aug 04 2026",
-    "End Date": "Aug 06 2026",
+    "Start Date": "Aug 02 2027",
+    "End Date": "Aug 05 2027",
     "Abstract Deadline": "",
     "Submission Deadline": "2027-01-31T23:59:59-12:00",
     "Notification": "",
@@ -11784,19 +11784,6 @@
     "link": "https://ijcb2026.ieee-biometrics.org/"
   },
   {
-    "name": "ECAI 2027",
-    "sub": [
-      "Artificial Intelligence"
-    ],
-    "Location": "Athens, Greece",
-    "Start Date": "Oct 04 2027",
-    "End Date": "Oct 07 2027",
-    "Abstract Deadline": "",
-    "Submission Deadline": "2027-04-14T23:59:59-12:00",
-    "Notification": "",
-    "link": "https://ecai2027.org/"
-  },
-  {
     "name": "AsiaJCIS 2026",
     "sub": [
       "Network System",
@@ -11957,6 +11944,19 @@
     "link": ""
   },
   {
+    "name": "ECAI 2027 - Main track; phase 1 notification June 11; author response June 26-30.",
+    "sub": [
+      "Artificial Intelligence"
+    ],
+    "Location": "Athens, Greece",
+    "Start Date": "Oct 04 2027",
+    "End Date": "Oct 07 2027",
+    "Abstract Deadline": "2027-04-26T23:59:59-12:00",
+    "Submission Deadline": "2027-04-30T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://ecai2027.org/"
+  },
+  {
     "name": "ICSPS 2026",
     "sub": [
       "Wireless/Communication"
@@ -12085,6 +12085,19 @@
     "Submission Deadline": "Jun 20 2027",
     "Notification": "",
     "link": ""
+  },
+  {
+    "name": "FAST 2028 - Spring deadline; USENIX preliminary CFP",
+    "sub": [
+      "Computer Architecture/Parallel Programming/Storage Technology"
+    ],
+    "Location": "Seattle, WA, USA",
+    "Start Date": "Feb 28 2028",
+    "End Date": "Mar 01 2028",
+    "Abstract Deadline": "",
+    "Submission Deadline": "2027-09-07T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://www.usenix.org/conference/fast28"
   },
   {
     "name": "09-13 June 2026, Bu dva , Montenegro",
@@ -12829,19 +12842,6 @@
     "Submission Deadline": "",
     "Notification": "",
     "link": ""
-  },
-  {
-    "name": "FAST 2028",
-    "sub": [
-      "Computer Architecture/Parallel Programming/Storage Technology"
-    ],
-    "Location": "Seattle, WA, USA",
-    "Start Date": "Feb 28 2028",
-    "End Date": "Mar 01 2028",
-    "Abstract Deadline": "",
-    "Submission Deadline": "",
-    "Notification": "",
-    "link": "https://www.usenix.org/conference/fast28"
   },
   {
     "name": "FDTC 2026",
