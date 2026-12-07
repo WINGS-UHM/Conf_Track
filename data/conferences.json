@@ -8548,8 +8548,8 @@
       "Interdiscipline/Mixture/Emerging"
     ],
     "Location": "Bellevue, Washington, USA",
-    "Start Date": "Jun 21 2027",
-    "End Date": "Jun 25 2027",
+    "Start Date": "Jun 22 2027",
+    "End Date": "Jun 24 2027",
     "Abstract Deadline": "",
     "Submission Deadline": "2026-10-30T21:00:00+00:00",
     "Notification": "",
@@ -9343,19 +9343,6 @@
     "link": "https://conf.researchr.org/home/CC-2027"
   },
   {
-    "name": "ICSIM 2027",
-    "sub": [
-      "Wireless/Communication"
-    ],
-    "Location": "Tokyo, Japan",
-    "Start Date": "Jan 20 2027",
-    "End Date": "",
-    "Abstract Deadline": "",
-    "Submission Deadline": "Dec 05 2026",
-    "Notification": "",
-    "link": ""
-  },
-  {
     "name": "CoNEXT 2026 - December Cycle",
     "sub": [
       "Network System"
@@ -9432,19 +9419,6 @@
     "End Date": "",
     "Abstract Deadline": "",
     "Submission Deadline": "Dec 07 2026",
-    "Notification": "",
-    "link": ""
-  },
-  {
-    "name": "SAND 2027",
-    "sub": [
-      "Network System"
-    ],
-    "Location": "Paderborn, Germany",
-    "Start Date": "Jun 30 2027",
-    "End Date": "",
-    "Abstract Deadline": "",
-    "Submission Deadline": "Dec 08 2026",
     "Notification": "",
     "link": ""
   },
@@ -9664,6 +9638,19 @@
     ],
     "Location": "Kolkata, India",
     "Start Date": "Feb 05 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Dec 15 2026",
+    "Notification": "",
+    "link": ""
+  },
+  {
+    "name": "SAND 2027",
+    "sub": [
+      "Network System"
+    ],
+    "Location": "Paderborn, Germany",
+    "Start Date": "Jun 30 2027",
     "End Date": "",
     "Abstract Deadline": "",
     "Submission Deadline": "Dec 15 2026",
@@ -9924,6 +9911,19 @@
     ],
     "Location": "Hong Kong, China",
     "Start Date": "Feb 26 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Dec 25 2026",
+    "Notification": "",
+    "link": ""
+  },
+  {
+    "name": "ICSIM 2027",
+    "sub": [
+      "Wireless/Communication"
+    ],
+    "Location": "Tokyo, Japan",
+    "Start Date": "Jan 20 2027",
     "End Date": "",
     "Abstract Deadline": "",
     "Submission Deadline": "Dec 25 2026",
@@ -10948,19 +10948,6 @@
     "link": ""
   },
   {
-    "name": "RSSRAIL2027",
-    "sub": [
-      "Security & Privacy"
-    ],
-    "Location": "Dresden, Germany",
-    "Start Date": "Jun 02 2027",
-    "End Date": "",
-    "Abstract Deadline": "",
-    "Submission Deadline": "Feb 05 2027",
-    "Notification": "",
-    "link": ""
-  },
-  {
     "name": "Welcome to attend ICSIP 2026!",
     "sub": [
       "Wireless/Communication"
@@ -11078,6 +11065,19 @@
     "Submission Deadline": "2027-02-10T11:59:59+00:00",
     "Notification": "",
     "link": "https://interspeech2027.org/"
+  },
+  {
+    "name": "RSSRAIL2027",
+    "sub": [
+      "Security & Privacy"
+    ],
+    "Location": "Dresden, Germany",
+    "Start Date": "Jun 02 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Feb 12 2027",
+    "Notification": "",
+    "link": ""
   },
   {
     "name": "ECOOP 2027 - Submission R2",
