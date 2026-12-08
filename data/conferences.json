@@ -1730,19 +1730,6 @@
     "link": ""
   },
   {
-    "name": "IWQoS 2026",
-    "sub": [
-      "Network System"
-    ],
-    "Location": "Istanbul, Türkiye",
-    "Start Date": "Jun 30 2026",
-    "End Date": "Jul 02 2026",
-    "Abstract Deadline": "2026-02-16T23:59:59-12:00",
-    "Submission Deadline": "2026-02-23T23:59:59-12:00",
-    "Notification": "",
-    "link": "https://iwqos2026.ieee-iwqos.org/"
-  },
-  {
     "name": "RE 2026 - Research Papers",
     "sub": [
       "Software Engineering/Operating System/Programming Language Design"
@@ -10107,8 +10094,8 @@
       "Network System"
     ],
     "Location": "Ghent, Belgium",
-    "Start Date": "",
-    "End Date": "",
+    "Start Date": "Apr 02 2027",
+    "End Date": "Apr 02 2027",
     "Abstract Deadline": "",
     "Submission Deadline": "2027-01-11T23:59:59-12:00",
     "Notification": "",
@@ -10787,6 +10774,19 @@
     "Submission Deadline": "Feb 01 2027",
     "Notification": "",
     "link": ""
+  },
+  {
+    "name": "IWQoS 2026",
+    "sub": [
+      "Network System"
+    ],
+    "Location": "Atlanta, Georgia, United States",
+    "Start Date": "Jun 07 2027",
+    "End Date": "Jun 09 2027",
+    "Abstract Deadline": "2027-01-25T00:00:00-05:00",
+    "Submission Deadline": "2027-02-01T00:00:00-05:00",
+    "Notification": "",
+    "link": "https://iwqos2026.ieee-iwqos.org/"
   },
   {
     "name": "BlockSys 2027 - Round 1 Submission Deadline",
@@ -11782,6 +11782,19 @@
     "Submission Deadline": "2027-04-10T23:59:59-12:00",
     "Notification": "",
     "link": "https://ijcb2026.ieee-biometrics.org/"
+  },
+  {
+    "name": "SSTD 2027 - Round 1; Regular research papers; extended from November 29 / December 6, 2026; notification January 2027 (TBD)",
+    "sub": [
+      "Database/Data Mining/Information Retrieval"
+    ],
+    "Location": "Raleigh, North Carolina, USA",
+    "Start Date": "",
+    "End Date": "",
+    "Abstract Deadline": "2027-04-04T23:59:59-12:00",
+    "Submission Deadline": "2027-04-11T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://sstdconf27.github.io/"
   },
   {
     "name": "AsiaJCIS 2026",
