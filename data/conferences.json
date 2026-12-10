@@ -9632,6 +9632,19 @@
     "link": ""
   },
   {
+    "name": "IFIP SEC 2027",
+    "sub": [
+      "Security & Privacy"
+    ],
+    "Location": "Linköping, Sweden",
+    "Start Date": "Jun 14 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Dec 15 2026",
+    "Notification": "",
+    "link": ""
+  },
+  {
     "name": "SAND 2027",
     "sub": [
       "Network System"
@@ -10356,6 +10369,19 @@
     "link": "https://hpdc.sci.utah.edu/2027/"
   },
   {
+    "name": "Shodh Shikhar 2027",
+    "sub": [
+      "Wireless/Communication"
+    ],
+    "Location": "Bhopal, India",
+    "Start Date": "Feb 12 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Jan 20 2027",
+    "Notification": "",
+    "link": ""
+  },
+  {
     "name": "SIGOPS ATC 2027",
     "sub": [
       "Computer Architecture/Parallel Programming/Storage Technology"
@@ -10715,6 +10741,19 @@
     ],
     "Location": "Flic en Flac, Mauritius",
     "Start Date": "Jul 22 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Jan 31 2027",
+    "Notification": "",
+    "link": ""
+  },
+  {
+    "name": "NETAPPS2027",
+    "sub": [
+      "Wireless/Communication"
+    ],
+    "Location": "Kuala Lumpur, Malaysia",
+    "Start Date": "May 05 2027",
     "End Date": "",
     "Abstract Deadline": "",
     "Submission Deadline": "Jan 31 2027",
@@ -11992,6 +12031,19 @@
     "End Date": "",
     "Abstract Deadline": "",
     "Submission Deadline": "May 14 2027",
+    "Notification": "",
+    "link": ""
+  },
+  {
+    "name": "ICNGCCT 2027",
+    "sub": [
+      "Wireless/Communication"
+    ],
+    "Location": "Frankfurt am Main, Germany",
+    "Start Date": "Oct 14 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "May 15 2027",
     "Notification": "",
     "link": ""
   },
