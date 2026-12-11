@@ -10750,7 +10750,8 @@
   {
     "name": "NETAPPS2027",
     "sub": [
-      "Wireless/Communication"
+      "Wireless/Communication",
+      "Security & Privacy"
     ],
     "Location": "Kuala Lumpur, Malaysia",
     "Start Date": "May 05 2027",
@@ -11818,7 +11819,7 @@
     "Start Date": "Sep 13 2027",
     "End Date": "Sep 17 2027",
     "Abstract Deadline": "",
-    "Submission Deadline": "2027-04-10T23:59:59-12:00",
+    "Submission Deadline": "2027-04-09T23:59:59-12:00",
     "Notification": "",
     "link": "https://ijcb2026.ieee-biometrics.org/"
   },
@@ -12037,7 +12038,8 @@
   {
     "name": "ICNGCCT 2027",
     "sub": [
-      "Wireless/Communication"
+      "Wireless/Communication",
+      "Security & Privacy"
     ],
     "Location": "Frankfurt am Main, Germany",
     "Start Date": "Oct 14 2027",
