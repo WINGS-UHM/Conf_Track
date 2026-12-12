@@ -9514,33 +9514,6 @@
     "link": ""
   },
   {
-    "name": "ICBDA2027",
-    "sub": [
-      "Security & Privacy"
-    ],
-    "Location": "Bangkok, Thailand",
-    "Start Date": "Apr 26 2027",
-    "End Date": "",
-    "Abstract Deadline": "",
-    "Submission Deadline": "Dec 10 2026",
-    "Notification": "",
-    "link": ""
-  },
-  {
-    "name": "ICIET 2026",
-    "sub": [
-      "Security & Privacy",
-      "Network System"
-    ],
-    "Location": "Osaka, Japan",
-    "Start Date": "Apr 09 2027",
-    "End Date": "",
-    "Abstract Deadline": "",
-    "Submission Deadline": "Dec 10 2026",
-    "Notification": "",
-    "link": ""
-  },
-  {
     "name": "MICETC-26-1",
     "sub": [
       "Security & Privacy"
@@ -10043,6 +10016,33 @@
     ],
     "Location": "Shanghai, China",
     "Start Date": "May 21 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Jan 10 2027",
+    "Notification": "",
+    "link": ""
+  },
+  {
+    "name": "ICBDA2027",
+    "sub": [
+      "Security & Privacy"
+    ],
+    "Location": "Bangkok, Thailand",
+    "Start Date": "Apr 26 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Jan 10 2027",
+    "Notification": "",
+    "link": ""
+  },
+  {
+    "name": "ICIET 2026",
+    "sub": [
+      "Security & Privacy",
+      "Network System"
+    ],
+    "Location": "Osaka, Japan",
+    "Start Date": "Apr 09 2027",
     "End Date": "",
     "Abstract Deadline": "",
     "Submission Deadline": "Jan 10 2027",
