@@ -4747,19 +4747,6 @@
     "link": ""
   },
   {
-    "name": "PRCV 2026",
-    "sub": [
-      "Graphics"
-    ],
-    "Location": "Harbin, China",
-    "Start Date": "Aug 23 2026",
-    "End Date": "Aug 24 2026",
-    "Abstract Deadline": "",
-    "Submission Deadline": "2026-05-30T23:59:59-12:00",
-    "Notification": "",
-    "link": "https://www.prcv.cn/web/#/home"
-  },
-  {
     "name": "UIC 2026",
     "sub": [
       "Computer–Human Interaction"
@@ -11732,6 +11719,19 @@
     "link": "https://2026.ieeeicip.org/"
   },
   {
+    "name": "IEEE VIS 2027",
+    "sub": [
+      "Graphics"
+    ],
+    "Location": "Chicago, Illinois, USA",
+    "Start Date": "Nov 07 2027",
+    "End Date": "Nov 12 2027",
+    "Abstract Deadline": "2027-03-21T23:59:59-12:00",
+    "Submission Deadline": "2027-03-31T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://ieeevis.org/year/2027/welcome/"
+  },
+  {
     "name": "SC 2026",
     "sub": [
       "Computer Architecture/Parallel Programming/Storage Technology"
@@ -11829,8 +11829,8 @@
       "Database/Data Mining/Information Retrieval"
     ],
     "Location": "Raleigh, North Carolina, USA",
-    "Start Date": "",
-    "End Date": "",
+    "Start Date": "Sep 01 2027",
+    "End Date": "Sep 03 2027",
     "Abstract Deadline": "2027-04-04T23:59:59-12:00",
     "Submission Deadline": "2027-04-11T23:59:59-12:00",
     "Notification": "",
@@ -12139,6 +12139,19 @@
     "Submission Deadline": "2027-06-06T23:59:59-12:00",
     "Notification": "",
     "link": "https://icdm2027-website.onrender.com/"
+  },
+  {
+    "name": "PRCV 2026",
+    "sub": [
+      "Graphics"
+    ],
+    "Location": "Dunhuang, China",
+    "Start Date": "Oct 15 2027",
+    "End Date": "Oct 17 2027",
+    "Abstract Deadline": "",
+    "Submission Deadline": "2027-06-10T23:59:59+08:00",
+    "Notification": "",
+    "link": "https://www.prcv.cn/web/#/home"
   },
   {
     "name": "ICSSS2027",
