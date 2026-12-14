@@ -1773,9 +1773,9 @@
     "sub": [
       "Artificial Intelligence"
     ],
-    "Location": "Amsterdam, Netherlands (Hybrid)",
-    "Start Date": "Aug 18 2026",
-    "End Date": "Aug 20 2026",
+    "Location": "Toronto, Canada",
+    "Start Date": "Aug 17 2027",
+    "End Date": "Aug 19 2027",
     "Abstract Deadline": "",
     "Submission Deadline": "2026-02-25T23:59:59-12:00",
     "Notification": "",
@@ -9657,19 +9657,6 @@
     "link": "https://saiconference.com/CVC"
   },
   {
-    "name": "ETS 2027 - Regular papers; official CFP dates. Clock 23:59:00 and timezone AoE are repository defaults, not published cutoff precision.",
-    "sub": [
-      "Computer Architecture/Parallel Programming/Storage Technology"
-    ],
-    "Location": "London, UK",
-    "Start Date": "May 24 2027",
-    "End Date": "May 28 2027",
-    "Abstract Deadline": "2026-12-08T23:59:59-12:00",
-    "Submission Deadline": "2026-12-15T23:59:59-12:00",
-    "Notification": "",
-    "link": "https://www.ets2027.co.uk/"
-  },
-  {
     "name": "ICDF2C 2027 - Full Paper Submission deadline",
     "sub": [
       "Network and System Security"
@@ -9811,6 +9798,19 @@
     "Submission Deadline": "2026-12-21T23:59:59+00:00",
     "Notification": "",
     "link": "https://gmp2026.kma.zcu.cz/"
+  },
+  {
+    "name": "ETS 2027 - Regular papers; official CFP dates. Clock 23:59:00 and timezone AoE are repository defaults, not published cutoff precision.",
+    "sub": [
+      "Computer Architecture/Parallel Programming/Storage Technology"
+    ],
+    "Location": "London, UK",
+    "Start Date": "May 24 2027",
+    "End Date": "May 28 2027",
+    "Abstract Deadline": "2026-12-15T23:59:59-12:00",
+    "Submission Deadline": "2026-12-22T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://www.ets2027.co.uk/"
   },
   {
     "name": "SECON 2027 - Acceptance results: February 15 (date-only; AoE end-of-day default converted to UTC-5).",
