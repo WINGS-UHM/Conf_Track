@@ -1769,19 +1769,6 @@
     "link": "https://interspeech2026.org/"
   },
   {
-    "name": "UAI 2026",
-    "sub": [
-      "Artificial Intelligence"
-    ],
-    "Location": "Toronto, Canada",
-    "Start Date": "Aug 17 2027",
-    "End Date": "Aug 19 2027",
-    "Abstract Deadline": "",
-    "Submission Deadline": "2026-02-25T23:59:59-12:00",
-    "Notification": "",
-    "link": "https://www.auai.org/uai2026/"
-  },
-  {
     "name": "IWPE26",
     "sub": [
       "Security & Privacy"
@@ -2612,19 +2599,6 @@
     "link": "https://esweek.org/emsoft/"
   },
   {
-    "name": "ICANN 2026",
-    "sub": [
-      "Artificial Intelligence"
-    ],
-    "Location": "Linköping, Sweden",
-    "Start Date": "Aug 24 2027",
-    "End Date": "Aug 27 2027",
-    "Abstract Deadline": "",
-    "Submission Deadline": "2026-03-30T23:59:59-12:00",
-    "Notification": "",
-    "link": "https://e-nns.org/icann2026/"
-  },
-  {
     "name": "CLPSC2026",
     "sub": [
       "Security & Privacy"
@@ -3323,19 +3297,6 @@
     "Submission Deadline": "2026-04-21T23:59:59-12:00",
     "Notification": "",
     "link": "https://sites.google.com/di.uniroma1.it/esorics2026/home"
-  },
-  {
-    "name": "RecSys 2026",
-    "sub": [
-      "Database/Data Mining/Information Retrieval"
-    ],
-    "Location": "Honolulu, O‘ahu, Hawaii, USA",
-    "Start Date": "Aug 23 2027",
-    "End Date": "Aug 27 2027",
-    "Abstract Deadline": "2026-04-14T23:59:59-12:00",
-    "Submission Deadline": "2026-04-21T23:59:59-12:00",
-    "Notification": "",
-    "link": "https://recsys.acm.org/recsys26"
   },
   {
     "name": "SIDS 2026",
@@ -8622,6 +8583,20 @@
     "link": ""
   },
   {
+    "name": "ICCC 2026",
+    "sub": [
+      "Wireless/Communication",
+      "Security & Privacy"
+    ],
+    "Location": "New Delhi, India",
+    "Start Date": "Nov 25 2026",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Nov 05 2026",
+    "Notification": "",
+    "link": ""
+  },
+  {
     "name": "ICCFN 2026",
     "sub": [
       "Security & Privacy",
@@ -8825,20 +8800,6 @@
     ],
     "Location": "Beijing, China",
     "Start Date": "Dec 18 2026",
-    "End Date": "",
-    "Abstract Deadline": "",
-    "Submission Deadline": "Nov 15 2026",
-    "Notification": "",
-    "link": ""
-  },
-  {
-    "name": "ICCC 2026",
-    "sub": [
-      "Wireless/Communication",
-      "Security & Privacy"
-    ],
-    "Location": "Chengdu, China",
-    "Start Date": "Dec 11 2026",
     "End Date": "",
     "Abstract Deadline": "",
     "Submission Deadline": "Nov 15 2026",
@@ -9798,6 +9759,19 @@
     "Submission Deadline": "2026-12-21T23:59:59+00:00",
     "Notification": "",
     "link": "https://gmp2026.kma.zcu.cz/"
+  },
+  {
+    "name": "WISTP 2027",
+    "sub": [
+      "Security & Privacy"
+    ],
+    "Location": "Djerba, Tunisia",
+    "Start Date": "Mar 19 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Dec 23 2026",
+    "Notification": "",
+    "link": ""
   },
   {
     "name": "ETS 2027 - Regular papers; official CFP dates. Clock 23:59:00 and timezone AoE are repository defaults, not published cutoff precision.",
@@ -11276,6 +11250,19 @@
     "link": "https://conf.researchr.org/home/icsme-2026"
   },
   {
+    "name": "UAI 2026",
+    "sub": [
+      "Artificial Intelligence"
+    ],
+    "Location": "Toronto, Canada",
+    "Start Date": "Aug 17 2027",
+    "End Date": "Aug 19 2027",
+    "Abstract Deadline": "",
+    "Submission Deadline": "2027-02-26T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://www.auai.org/uai2026/"
+  },
+  {
     "name": "ASPAI' 2026",
     "sub": [
       "Wireless/Communication"
@@ -11641,6 +11628,19 @@
     "link": ""
   },
   {
+    "name": "ECML-PKDD 2027 - Research track",
+    "sub": [
+      "Database/Data Mining/Information Retrieval"
+    ],
+    "Location": "Eindhoven, The Netherlands",
+    "Start Date": "Aug 30 2027",
+    "End Date": "Sep 03 2027",
+    "Abstract Deadline": "2027-03-05T23:59:59-12:00",
+    "Submission Deadline": "2027-03-12T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://ecmlpkdd.org/2027/"
+  },
+  {
     "name": "ICIC 2027 - Regular papers; rebuttal notification April 15, 2027",
     "sub": [
       "Interdiscipline/Mixture/Emerging"
@@ -11652,6 +11652,19 @@
     "Submission Deadline": "2027-03-15T23:59:59-12:00",
     "Notification": "",
     "link": "http://ic-icc.cn/2027/index.php"
+  },
+  {
+    "name": "ICANN 2026",
+    "sub": [
+      "Artificial Intelligence"
+    ],
+    "Location": "Linköping, Sweden",
+    "Start Date": "Aug 24 2027",
+    "End Date": "Aug 27 2027",
+    "Abstract Deadline": "",
+    "Submission Deadline": "2027-03-16T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://e-nns.org/icann2026/"
   },
   {
     "name": "MoDELS 2026",
@@ -11702,6 +11715,19 @@
     "End Date": "",
     "Abstract Deadline": "",
     "Submission Deadline": "Mar 30 2027",
+    "Notification": "",
+    "link": ""
+  },
+  {
+    "name": "APF27",
+    "sub": [
+      "Security & Privacy"
+    ],
+    "Location": "Tilburg, Netherlands",
+    "Start Date": "Sep 23 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Mar 31 2027",
     "Notification": "",
     "link": ""
   },
@@ -11811,6 +11837,19 @@
     "link": "https://uist.acm.org/2026/"
   },
   {
+    "name": "RecSys 2026",
+    "sub": [
+      "Database/Data Mining/Information Retrieval"
+    ],
+    "Location": "Honolulu, O‘ahu, Hawaii, USA",
+    "Start Date": "Aug 23 2027",
+    "End Date": "Aug 27 2027",
+    "Abstract Deadline": "2027-04-01T23:59:59-12:00",
+    "Submission Deadline": "2027-04-08T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://recsys.acm.org/recsys26"
+  },
+  {
     "name": "IJCB 2026",
     "sub": [
       "Artificial Intelligence"
@@ -11843,7 +11882,7 @@
       "Security & Privacy"
     ],
     "Location": "Urayasu, Japan",
-    "Start Date": "Aug 03 2027",
+    "Start Date": "Aug 18 2027",
     "End Date": "",
     "Abstract Deadline": "",
     "Submission Deadline": "Apr 16 2027",
@@ -11903,6 +11942,33 @@
     "Submission Deadline": "2027-04-21T11:59:59+00:00",
     "Notification": "",
     "link": "https://cgs-network.org/cgi27/"
+  },
+  {
+    "name": "ESORICS 2027 - Winter",
+    "sub": [
+      "Uncategorized",
+      "Network and System Security"
+    ],
+    "Location": "Vienna, Austria",
+    "Start Date": "Sep 13 2027",
+    "End Date": "Sep 15 2027",
+    "Abstract Deadline": "",
+    "Submission Deadline": "2027-04-20T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://www.esorics2027.org/"
+  },
+  {
+    "name": "ICICSP 2027",
+    "sub": [
+      "Wireless/Communication"
+    ],
+    "Location": "Xi'an, China",
+    "Start Date": "Oct 15 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Apr 25 2027",
+    "Notification": "",
+    "link": ""
   },
   {
     "name": "Thank you for attending ICICSP 2026!",
@@ -12794,7 +12860,7 @@
     "link": ""
   },
   {
-    "name": "DIFCON - DIGITAL FUTURES INTERNATIONAL CONGRESS",
+    "name": "DIFCON 2027 – Digital Futures International Congress",
     "sub": [
       "Wireless/Communication"
     ],
@@ -12846,19 +12912,6 @@
     "link": "https://easychair.org/conferences?conf=bdsc2026"
   },
   {
-    "name": "ECML-PKDD 2027",
-    "sub": [
-      "Database/Data Mining/Information Retrieval"
-    ],
-    "Location": "Eindhoven, The Netherlands",
-    "Start Date": "Aug 30 2027",
-    "End Date": "Sep 03 2027",
-    "Abstract Deadline": "",
-    "Submission Deadline": "",
-    "Notification": "",
-    "link": "https://ecmlpkdd.org/2027/"
-  },
-  {
     "name": "ECSCW 2027",
     "sub": [
       "Computer–Human Interaction"
@@ -12896,19 +12949,6 @@
     "Submission Deadline": "",
     "Notification": "",
     "link": "https://sites.google.com/di.uniroma1.it/esorics2026/"
-  },
-  {
-    "name": "ESORICS - Winter",
-    "sub": [
-      "Uncategorized"
-    ],
-    "Location": "Vienna, Austria",
-    "Start Date": "Sep 13 2027",
-    "End Date": "",
-    "Abstract Deadline": "",
-    "Submission Deadline": "",
-    "Notification": "",
-    "link": "https://www.esorics2027.org/"
   },
   {
     "name": "FACTUM27",
