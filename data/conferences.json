@@ -9605,19 +9605,6 @@
     "link": "https://icaps26.icaps-conference.org/"
   },
   {
-    "name": "CVC 2027 - Round 1",
-    "sub": [
-      "Artificial Intelligence"
-    ],
-    "Location": "Amsterdam, Netherlands",
-    "Start Date": "Apr 15 2027",
-    "End Date": "Apr 16 2027",
-    "Abstract Deadline": "",
-    "Submission Deadline": "2026-12-15T23:59:59-12:00",
-    "Notification": "",
-    "link": "https://saiconference.com/CVC"
-  },
-  {
     "name": "ICDF2C 2027 - Full Paper Submission deadline",
     "sub": [
       "Network and System Security"
@@ -10248,6 +10235,19 @@
     "Submission Deadline": "2027-01-15T23:59:59-12:00",
     "Notification": "",
     "link": "https://ches.iacr.org/2026/"
+  },
+  {
+    "name": "CVC 2027 - Late Breaking Round",
+    "sub": [
+      "Artificial Intelligence"
+    ],
+    "Location": "Amsterdam, Netherlands",
+    "Start Date": "Apr 15 2027",
+    "End Date": "Apr 16 2027",
+    "Abstract Deadline": "",
+    "Submission Deadline": "2027-01-15T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://saiconference.com/CVC"
   },
   {
     "name": "FTC 2027 - Round 1",
