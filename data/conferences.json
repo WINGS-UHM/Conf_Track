@@ -7899,19 +7899,6 @@
     "link": "https://eg2026.github.io/"
   },
   {
-    "name": "FSE 2026",
-    "sub": [
-      "Software Engineering/Operating System/Programming Language Design"
-    ],
-    "Location": "Shenzhen, China",
-    "Start Date": "Jul 12 2027",
-    "End Date": "Jul 16 2027",
-    "Abstract Deadline": "2025-09-04T23:59:59-12:00",
-    "Submission Deadline": "2026-10-02T23:59:59-12:00",
-    "Notification": "",
-    "link": "https://conf.researchr.org/home/fse-2026"
-  },
-  {
     "name": "PLSC-E 2026",
     "sub": [
       "Security & Privacy"
@@ -7923,6 +7910,19 @@
     "Submission Deadline": "Oct 04 2026",
     "Notification": "",
     "link": ""
+  },
+  {
+    "name": "FSE 2026",
+    "sub": [
+      "Software Engineering/Operating System/Programming Language Design"
+    ],
+    "Location": "Shenzhen, China",
+    "Start Date": "Jul 12 2027",
+    "End Date": "Jul 16 2027",
+    "Abstract Deadline": "2025-09-04T23:59:59-12:00",
+    "Submission Deadline": "2026-10-03T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://conf.researchr.org/home/fse-2026"
   },
   {
     "name": "WCITDAIS-2026",
@@ -11868,8 +11868,8 @@
       "Database/Data Mining/Information Retrieval"
     ],
     "Location": "Raleigh, North Carolina, USA",
-    "Start Date": "Sep 01 2027",
-    "End Date": "Sep 03 2027",
+    "Start Date": "Aug 09 2027",
+    "End Date": "Aug 11 2027",
     "Abstract Deadline": "2027-04-04T23:59:59-12:00",
     "Submission Deadline": "2027-04-11T23:59:59-12:00",
     "Notification": "",
