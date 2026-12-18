@@ -12246,6 +12246,32 @@
     "link": "https://www.usenix.org/conference/fast28"
   },
   {
+    "name": "SIGMOD 2028 - round 1",
+    "sub": [
+      "Database/Data Mining/Information Retrieval"
+    ],
+    "Location": "Seoul, South Korea",
+    "Start Date": "Jun 17 2028",
+    "End Date": "Jun 23 2028",
+    "Abstract Deadline": "2027-10-10T23:59:59-12:00",
+    "Submission Deadline": "2027-10-17T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://2028.sigmod.org/"
+  },
+  {
+    "name": "PODS 2028 - Second Submission Cycle",
+    "sub": [
+      "Database/Data Mining/Information Retrieval"
+    ],
+    "Location": "Seoul, South Korea",
+    "Start Date": "Jun 17 2028",
+    "End Date": "Jun 23 2028",
+    "Abstract Deadline": "2027-12-01T23:59:59-12:00",
+    "Submission Deadline": "2027-12-08T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://2028.sigmod.org/calls/pods-research/"
+  },
+  {
     "name": "09-13 June 2026, Bu dva , Montenegro",
     "sub": [
       "Wireless/Communication"
@@ -13853,6 +13879,19 @@
     "Submission Deadline": "",
     "Notification": "",
     "link": ""
+  },
+  {
+    "name": "June 2026, Malang, Indonesia (Hybrid)",
+    "sub": [
+      "Wireless/Communication"
+    ],
+    "Location": "",
+    "Start Date": "",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "",
+    "Notification": "",
+    "link": "http://eeccis.ub.ac.id"
   },
   {
     "name": "Keynote Speakers",
