@@ -8839,7 +8839,7 @@
       "Security & Privacy"
     ],
     "Location": "New Delhi, India",
-    "Start Date": "Jan 29 2027",
+    "Start Date": "Feb 05 2027",
     "End Date": "",
     "Abstract Deadline": "",
     "Submission Deadline": "Nov 15 2026",
@@ -10712,7 +10712,8 @@
     "name": "NETAPPS2027",
     "sub": [
       "Wireless/Communication",
-      "Security & Privacy"
+      "Security & Privacy",
+      "Network System"
     ],
     "Location": "Kuala Lumpur, Malaysia",
     "Start Date": "May 05 2027",
@@ -11960,7 +11961,8 @@
   {
     "name": "ICICSP 2027",
     "sub": [
-      "Wireless/Communication"
+      "Wireless/Communication",
+      "Network System"
     ],
     "Location": "Xi'an, China",
     "Start Date": "Oct 15 2027",
