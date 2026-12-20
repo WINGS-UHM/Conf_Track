@@ -9055,20 +9055,6 @@
     "link": ""
   },
   {
-    "name": "IEEE Latin-IoT 2027",
-    "sub": [
-      "Wireless/Communication",
-      "Network System"
-    ],
-    "Location": "Santiago, Chile",
-    "Start Date": "Apr 28 2027",
-    "End Date": "",
-    "Abstract Deadline": "",
-    "Submission Deadline": "Nov 28 2026",
-    "Notification": "",
-    "link": ""
-  },
-  {
     "name": "IEEE LatinIoT 2027",
     "sub": [
       "Network System",
@@ -9094,19 +9080,6 @@
     "Submission Deadline": "Nov 30 2026",
     "Notification": "",
     "link": ""
-  },
-  {
-    "name": "Intelligent Integrated Systems: From Embedded Multicore Computing to Neuromorphic and Humanoid Technologies",
-    "sub": [
-      "Wireless/Communication"
-    ],
-    "Location": "",
-    "Start Date": "Nov 3, 2026:",
-    "End Date": "",
-    "Abstract Deadline": "",
-    "Submission Deadline": "Nov 30 2026",
-    "Notification": "",
-    "link": "https://mcsoc-forum.org"
   },
   {
     "name": "IPCRC-26",
@@ -9696,6 +9669,20 @@
     "link": ""
   },
   {
+    "name": "IEEE Latin-IoT 2027",
+    "sub": [
+      "Wireless/Communication",
+      "Network System"
+    ],
+    "Location": "Santiago, Chile",
+    "Start Date": "Apr 28 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Dec 20 2026",
+    "Notification": "",
+    "link": ""
+  },
+  {
     "name": "QSys2027",
     "sub": [
       "Wireless/Communication"
@@ -9767,7 +9754,7 @@
     ],
     "Location": "London, UK",
     "Start Date": "May 24 2027",
-    "End Date": "May 28 2027",
+    "End Date": "May 27 2027",
     "Abstract Deadline": "2026-12-15T23:59:59-12:00",
     "Submission Deadline": "2026-12-22T23:59:59-12:00",
     "Notification": "",
@@ -9889,6 +9876,19 @@
     "Submission Deadline": "Dec 30 2026",
     "Notification": "",
     "link": ""
+  },
+  {
+    "name": "Intelligent Integrated Systems: From Embedded Multicore Computing to Neuromorphic and Humanoid Technologies",
+    "sub": [
+      "Wireless/Communication"
+    ],
+    "Location": "",
+    "Start Date": "at The University of Electro-Communications in Tokyo, Japan, on May 10–13, 2027.",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Dec 31 2026",
+    "Notification": "",
+    "link": "https://mcsoc-forum.org"
   },
   {
     "name": "SPICE 2027",
@@ -11627,6 +11627,19 @@
     "Submission Deadline": "Mar 10 2027",
     "Notification": "",
     "link": ""
+  },
+  {
+    "name": "ASE 2027 - Early rejection May 19. Initial notification June 10. Major revision due July 8 with final notification July 27.",
+    "sub": [
+      "Software Engineering/Operating System/Programming Language Design"
+    ],
+    "Location": "El Paso, Texas, USA",
+    "Start Date": "Oct 24 2027",
+    "End Date": "Oct 28 2027",
+    "Abstract Deadline": "2027-03-04T23:59:59-12:00",
+    "Submission Deadline": "2027-03-10T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://conf.researchr.org/home/ase-2027"
   },
   {
     "name": "ECML-PKDD 2027 - Research track",
