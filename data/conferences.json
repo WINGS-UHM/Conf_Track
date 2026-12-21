@@ -9656,19 +9656,6 @@
     "link": "https://ispass.org/ispass2026/"
   },
   {
-    "name": "ICAID 2027",
-    "sub": [
-      "Security & Privacy"
-    ],
-    "Location": "Paris, France",
-    "Start Date": "Mar 17 2027",
-    "End Date": "",
-    "Abstract Deadline": "",
-    "Submission Deadline": "Dec 20 2026",
-    "Notification": "",
-    "link": ""
-  },
-  {
     "name": "IEEE Latin-IoT 2027",
     "sub": [
       "Wireless/Communication",
@@ -9676,19 +9663,6 @@
     ],
     "Location": "Santiago, Chile",
     "Start Date": "Apr 28 2027",
-    "End Date": "",
-    "Abstract Deadline": "",
-    "Submission Deadline": "Dec 20 2026",
-    "Notification": "",
-    "link": ""
-  },
-  {
-    "name": "QSys2027",
-    "sub": [
-      "Wireless/Communication"
-    ],
-    "Location": "Dallas Fort-Worth, Texas, United States",
-    "Start Date": "May 24 2027",
     "End Date": "",
     "Abstract Deadline": "",
     "Submission Deadline": "Dec 20 2026",
@@ -9941,6 +9915,19 @@
     "End Date": "",
     "Abstract Deadline": "",
     "Submission Deadline": "Jan 01 2027",
+    "Notification": "",
+    "link": ""
+  },
+  {
+    "name": "QSys2027",
+    "sub": [
+      "Wireless/Communication"
+    ],
+    "Location": "Dallas Fort-Worth, Texas, United States",
+    "Start Date": "May 24 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Jan 04 2027",
     "Notification": "",
     "link": ""
   },
@@ -10330,6 +10317,19 @@
     "link": "https://hpdc.sci.utah.edu/2027/"
   },
   {
+    "name": "ICAID 2027",
+    "sub": [
+      "Security & Privacy"
+    ],
+    "Location": "Paris, France",
+    "Start Date": "Mar 17 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Jan 20 2027",
+    "Notification": "",
+    "link": ""
+  },
+  {
     "name": "Shodh Shikhar 2027",
     "sub": [
       "Wireless/Communication"
@@ -10603,19 +10603,6 @@
     "Submission Deadline": "2027-01-28T22:00:00+00:00",
     "Notification": "",
     "link": "https://s2027.siggraph.org/"
-  },
-  {
-    "name": "EIGN-2027",
-    "sub": [
-      "Security & Privacy"
-    ],
-    "Location": "Mexico City, Mexico",
-    "Start Date": "Feb 11 2027",
-    "End Date": "",
-    "Abstract Deadline": "",
-    "Submission Deadline": "Jan 29 2027",
-    "Notification": "",
-    "link": ""
   },
   {
     "name": "CSFW 2027 - Winter",
@@ -11015,6 +11002,19 @@
     "link": "https://2027.worldhaptics.org/"
   },
   {
+    "name": "EIGN-2027",
+    "sub": [
+      "Security & Privacy"
+    ],
+    "Location": "Mexico City, Mexico",
+    "Start Date": "Feb 11 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Feb 07 2027",
+    "Notification": "",
+    "link": ""
+  },
+  {
     "name": "EUSIPCO 2026",
     "sub": [
       "Software Engineering/Operating System/Programming Language Design",
@@ -11236,6 +11236,19 @@
     "Submission Deadline": "2027-02-25T23:59:59-12:00",
     "Notification": "",
     "link": "https://icfp26.sigplan.org/"
+  },
+  {
+    "name": "SOUPS 2027 - Mandatory paper registration requires title and abstract, not a PDF.",
+    "sub": [
+      "Network and System Security"
+    ],
+    "Location": "Denver, Colorado, USA",
+    "Start Date": "Aug 08 2027",
+    "End Date": "Aug 10 2027",
+    "Abstract Deadline": "2027-02-18T23:59:59-12:00",
+    "Submission Deadline": "2027-02-25T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://www.usenix.org/conference/soups2027"
   },
   {
     "name": "ICSME 2026 - Research Papers Track",
@@ -14366,19 +14379,6 @@
     "Submission Deadline": "",
     "Notification": "",
     "link": "https://2026.softcom.fesb.unist.hr"
-  },
-  {
-    "name": "SOUPS 2027",
-    "sub": [
-      "Network and System Security"
-    ],
-    "Location": "Denver, Colorado, USA",
-    "Start Date": "Aug 08 2027",
-    "End Date": "Aug 10 2027",
-    "Abstract Deadline": "",
-    "Submission Deadline": "",
-    "Notification": "",
-    "link": "https://www.usenix.org/conference/soups2027"
   },
   {
     "name": "SPIoT 2026",
