@@ -2625,20 +2625,6 @@
     "link": ""
   },
   {
-    "name": "MARESEC 2026",
-    "sub": [
-      "Security and Privacy",
-      "Security & Privacy"
-    ],
-    "Location": "Bremerhaven, Germany",
-    "Start Date": "Jun 24 2026",
-    "End Date": "",
-    "Abstract Deadline": "",
-    "Submission Deadline": "Apr 01 2026",
-    "Notification": "",
-    "link": ""
-  },
-  {
     "name": "COLM 2026",
     "sub": [
       "Artificial Intelligence"
@@ -9591,32 +9577,6 @@
     "link": "https://icdf2c.eai-conferences.org/2027/"
   },
   {
-    "name": "IntelliSys 2027 - Round 1",
-    "sub": [
-      "Artificial Intelligence"
-    ],
-    "Location": "Amsterdam, Netherlands",
-    "Start Date": "Sep 02 2027",
-    "End Date": "Sep 03 2027",
-    "Abstract Deadline": "",
-    "Submission Deadline": "2026-12-15T23:59:59-12:00",
-    "Notification": "",
-    "link": "https://saiconference.com/IntelliSys"
-  },
-  {
-    "name": "SAI Computing Conference 2027",
-    "sub": [
-      "Interdiscipline/Mixture/Emerging"
-    ],
-    "Location": "London, United Kingdom",
-    "Start Date": "Jul 08 2027",
-    "End Date": "Jul 09 2027",
-    "Abstract Deadline": "",
-    "Submission Deadline": "2026-12-15T23:59:59-12:00",
-    "Notification": "",
-    "link": "https://saiconference.com/Computing"
-  },
-  {
     "name": "SEC 2027 - Full papers",
     "sub": [
       "Network and System Security"
@@ -10237,19 +10197,6 @@
     "link": "https://saiconference.com/CVC"
   },
   {
-    "name": "FTC 2027 - Round 1",
-    "sub": [
-      "Interdiscipline/Mixture/Emerging"
-    ],
-    "Location": "Nice, France",
-    "Start Date": "Oct 14 2027",
-    "End Date": "Oct 15 2027",
-    "Abstract Deadline": "",
-    "Submission Deadline": "2027-01-15T23:59:59-12:00",
-    "Notification": "",
-    "link": "https://saiconference.com/FTC"
-  },
-  {
     "name": "ICWSM 2026 - 3rd Full-paper Deadline",
     "sub": [
       "Computer-Human Interaction",
@@ -10262,6 +10209,32 @@
     "Submission Deadline": "2027-01-15T23:59:59-12:00",
     "Notification": "",
     "link": "https://www.icwsm.org/2026/index.html"
+  },
+  {
+    "name": "IntelliSys 2027 - Round 1",
+    "sub": [
+      "Artificial Intelligence"
+    ],
+    "Location": "Amsterdam, Netherlands",
+    "Start Date": "Sep 02 2027",
+    "End Date": "Sep 03 2027",
+    "Abstract Deadline": "",
+    "Submission Deadline": "2027-01-15T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://saiconference.com/IntelliSys"
+  },
+  {
+    "name": "SAI Computing Conference 2027",
+    "sub": [
+      "Interdiscipline/Mixture/Emerging"
+    ],
+    "Location": "London, United Kingdom",
+    "Start Date": "Jul 08 2027",
+    "End Date": "Jul 09 2027",
+    "Abstract Deadline": "",
+    "Submission Deadline": "2027-01-15T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://saiconference.com/Computing"
   },
   {
     "name": "ICCTIRA’27",
@@ -10354,6 +10327,19 @@
     "Submission Deadline": "2027-01-19T23:59:59-12:00",
     "Notification": "",
     "link": "https://atc.sigops.org/2027/"
+  },
+  {
+    "name": "WEIS 2027",
+    "sub": [
+      "Security & Privacy"
+    ],
+    "Location": "Munich, Germany",
+    "Start Date": "Jun 16 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Jan 21 2027",
+    "Notification": "",
+    "link": ""
   },
   {
     "name": "CAV 2026",
@@ -10657,6 +10643,19 @@
     "link": "https://spaa.acm.org/"
   },
   {
+    "name": "BCRA2027",
+    "sub": [
+      "Security & Privacy"
+    ],
+    "Location": "Guangzhou, China",
+    "Start Date": "Jul 09 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Jan 31 2027",
+    "Notification": "",
+    "link": ""
+  },
+  {
     "name": "CYPSY30",
     "sub": [
       "Network System"
@@ -10704,6 +10703,19 @@
     ],
     "Location": "Kuala Lumpur, Malaysia",
     "Start Date": "May 05 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Jan 31 2027",
+    "Notification": "",
+    "link": ""
+  },
+  {
+    "name": "OID2027",
+    "sub": [
+      "Security & Privacy"
+    ],
+    "Location": "Oslo, Norway",
+    "Start Date": "May 26 2027",
     "End Date": "",
     "Abstract Deadline": "",
     "Submission Deadline": "Jan 31 2027",
@@ -10841,6 +10853,19 @@
     "Submission Deadline": "2027-01-31T23:59:59-12:00",
     "Notification": "",
     "link": "https://attend.ieee.org/wcci-2026/"
+  },
+  {
+    "name": "FTC 2027 - Round 1",
+    "sub": [
+      "Interdiscipline/Mixture/Emerging"
+    ],
+    "Location": "Nice, France",
+    "Start Date": "Oct 14 2027",
+    "End Date": "Oct 15 2027",
+    "Abstract Deadline": "",
+    "Submission Deadline": "2027-02-01T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://saiconference.com/FTC"
   },
   {
     "name": "HotOS 2027",
@@ -11182,6 +11207,20 @@
     "End Date": "",
     "Abstract Deadline": "",
     "Submission Deadline": "Feb 21 2027",
+    "Notification": "",
+    "link": ""
+  },
+  {
+    "name": "MARESEC 2026",
+    "sub": [
+      "Security and Privacy",
+      "Security & Privacy"
+    ],
+    "Location": "Rostock, Germany",
+    "Start Date": "May 19 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Feb 22 2027",
     "Notification": "",
     "link": ""
   },
@@ -12012,6 +12051,19 @@
     "link": "https://www.icsp.org"
   },
   {
+    "name": "QCE27",
+    "sub": [
+      "Network System"
+    ],
+    "Location": "Raleigh, North Carolina, United States",
+    "Start Date": "Oct 10 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Apr 26 2027",
+    "Notification": "",
+    "link": ""
+  },
+  {
     "name": "CADE 2027",
     "sub": [
       "Computing Theory"
@@ -12809,6 +12861,19 @@
     "link": ""
   },
   {
+    "name": "CINT2027",
+    "sub": [
+      "Network System"
+    ],
+    "Location": "Beijing, China",
+    "Start Date": "May 07 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "",
+    "Notification": "",
+    "link": ""
+  },
+  {
     "name": "CISIS-2026",
     "sub": [
       "Wireless/Communication"
@@ -13275,6 +13340,19 @@
     ],
     "Location": "Rome, Italy",
     "Start Date": "Jul 12 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "",
+    "Notification": "",
+    "link": ""
+  },
+  {
+    "name": "ICCNC 2027",
+    "sub": [
+      "Network System"
+    ],
+    "Location": "Qingdao, China",
+    "Start Date": "May 15 2027",
     "End Date": "",
     "Abstract Deadline": "",
     "Submission Deadline": "",
@@ -13902,6 +13980,19 @@
     ],
     "Location": "Tenerife, Spain",
     "Start Date": "Jun 14 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "",
+    "Notification": "",
+    "link": ""
+  },
+  {
+    "name": "IWSSIP 2027",
+    "sub": [
+      "Wireless/Communication"
+    ],
+    "Location": "Ljubljana, Slovenia",
+    "Start Date": "Jun 09 2027",
     "End Date": "",
     "Abstract Deadline": "",
     "Submission Deadline": "",
