@@ -9838,19 +9838,6 @@
     "link": ""
   },
   {
-    "name": "ICME 2026",
-    "sub": [
-      "Graphics"
-    ],
-    "Location": "Xiamen, China",
-    "Start Date": "Jul 13 2027",
-    "End Date": "Jul 17 2027",
-    "Abstract Deadline": "",
-    "Submission Deadline": "2026-12-30T23:59:59-12:00",
-    "Notification": "",
-    "link": "https://2026.ieeeicme.org/"
-  },
-  {
     "name": "ICCAE 2027",
     "sub": [
       "Network System",
@@ -9956,6 +9943,19 @@
     "Submission Deadline": "2027-01-10T23:59:59-12:00",
     "Notification": "",
     "link": "https://bisconf.org/2026/"
+  },
+  {
+    "name": "ICME 2026",
+    "sub": [
+      "Graphics"
+    ],
+    "Location": "Xiamen, China",
+    "Start Date": "Jul 13 2027",
+    "End Date": "Jul 17 2027",
+    "Abstract Deadline": "",
+    "Submission Deadline": "2027-01-10T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://2026.ieeeicme.org/"
   },
   {
     "name": "ISIT 2026",
@@ -11694,6 +11694,19 @@
     "link": "https://conf.researchr.org/home/ase-2027"
   },
   {
+    "name": "ICCV 2027",
+    "sub": [
+      "Artificial Intelligence"
+    ],
+    "Location": "Hong Kong, China",
+    "Start Date": "Oct 05 2027",
+    "End Date": "Oct 07 2027",
+    "Abstract Deadline": "2027-03-04T23:59:59-12:00",
+    "Submission Deadline": "2027-03-11T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://iccv.thecvf.com/Conferences/2027"
+  },
+  {
     "name": "ECML-PKDD 2027 - Research track",
     "sub": [
       "Database/Data Mining/Information Retrieval"
@@ -13384,19 +13397,6 @@
     "Submission Deadline": "",
     "Notification": "",
     "link": "https://iccsp.apec.edu.in"
-  },
-  {
-    "name": "ICCV 2027",
-    "sub": [
-      "Artificial Intelligence"
-    ],
-    "Location": "Hong Kong, China",
-    "Start Date": "Oct 05 2027",
-    "End Date": "Oct 07 2027",
-    "Abstract Deadline": "",
-    "Submission Deadline": "",
-    "Notification": "",
-    "link": "https://iccv.thecvf.com/Conferences/2027"
   },
   {
     "name": "ICET 2027 The 10th International Conference on Electronics Technology",
