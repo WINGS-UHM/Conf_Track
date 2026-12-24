@@ -4537,19 +4537,6 @@
     "link": "https://conferences.sigappfr.org/apweb2026/"
   },
   {
-    "name": "CLEF 2026",
-    "sub": [
-      "Database/Data Mining/Information Retrieval"
-    ],
-    "Location": "Bucharest, Romania",
-    "Start Date": "Sep 14 2027",
-    "End Date": "Sep 17 2027",
-    "Abstract Deadline": "",
-    "Submission Deadline": "2026-05-25T23:59:59-12:00",
-    "Notification": "",
-    "link": "https://clef2026.clef-initiative.eu/"
-  },
-  {
     "name": "SYSTOR 2026 - Full and Short Papers Track",
     "sub": [
       "Computer Architecture/Parallel Programming/Storage Technology"
@@ -7641,7 +7628,7 @@
     ],
     "Location": "Rabat, Morocco",
     "Start Date": "Apr 19 2027",
-    "End Date": "Apr 23 2027",
+    "End Date": "Apr 22 2027",
     "Abstract Deadline": "2026-09-17T23:59:59-12:00",
     "Submission Deadline": "2026-09-24T23:59:59-12:00",
     "Notification": "",
@@ -12248,6 +12235,19 @@
     "link": "https://cog2027.u-aizu.ac.jp/"
   },
   {
+    "name": "CLEF 2026",
+    "sub": [
+      "Database/Data Mining/Information Retrieval"
+    ],
+    "Location": "Bucharest, Romania",
+    "Start Date": "Sep 07 2027",
+    "End Date": "Sep 10 2027",
+    "Abstract Deadline": "",
+    "Submission Deadline": "2027-05-18T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://clef2026.clef-initiative.eu/"
+  },
+  {
     "name": "Welcome to IEEE MENACOMM 2027",
     "sub": [
       "Wireless/Communication"
@@ -12324,6 +12324,19 @@
     "Submission Deadline": "Jun 20 2027",
     "Notification": "",
     "link": ""
+  },
+  {
+    "name": "2026 IEEE International Conference on Smart Mobility (SM)",
+    "sub": [
+      "Wireless/Communication"
+    ],
+    "Location": "",
+    "Start Date": "May 11-13, 2026",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Jul 19 2027",
+    "Notification": "",
+    "link": "https://ieeesm.org"
   },
   {
     "name": "FAST 2028 - Spring deadline; USENIX preliminary CFP",
@@ -12416,19 +12429,6 @@
     "Submission Deadline": "",
     "Notification": "",
     "link": "http://icp2026.photonicssociety.org.my"
-  },
-  {
-    "name": "2026 IEEE International Conference on Smart Mobility (SM)",
-    "sub": [
-      "Wireless/Communication"
-    ],
-    "Location": "",
-    "Start Date": "May 11-13, 2026",
-    "End Date": "",
-    "Abstract Deadline": "",
-    "Submission Deadline": "",
-    "Notification": "",
-    "link": "https://ieeesm.org"
   },
   {
     "name": "26th International Conference on Innovations for Community Services (I4CS)",
@@ -13068,6 +13068,19 @@
     "Submission Deadline": "",
     "Notification": "",
     "link": "https://eng.buu.ac.th/ecti-con2026"
+  },
+  {
+    "name": "ER 2027",
+    "sub": [
+      "Database/Data Mining/Information Retrieval"
+    ],
+    "Location": "Guimarães, Portugal",
+    "Start Date": "Oct 19 2027",
+    "End Date": "Oct 22 2027",
+    "Abstract Deadline": "",
+    "Submission Deadline": "",
+    "Notification": "",
+    "link": "https://er2027.dsi.uminho.pt/"
   },
   {
     "name": "ESORICS - Cycle 1",
