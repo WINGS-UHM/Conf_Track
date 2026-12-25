@@ -1442,19 +1442,6 @@
     "link": "https://icalppodcspaa2026.cs.rhul.ac.uk/"
   },
   {
-    "name": "SIGKDD 2026 - 2nd round of 2 total rounds",
-    "sub": [
-      "Database/Data Mining/Information Retrieval"
-    ],
-    "Location": "Jeju, Korea",
-    "Start Date": "Aug 10 2026",
-    "End Date": "Aug 13 2026",
-    "Abstract Deadline": "2026-02-01T23:59:59-12:00",
-    "Submission Deadline": "2026-02-08T23:59:59-12:00",
-    "Notification": "",
-    "link": "https://kdd2026.kdd.org/"
-  },
-  {
     "name": "CRYPTO 2026",
     "sub": [
       "Network and System Security"
@@ -4502,9 +4489,9 @@
     "sub": [
       "Database/Data Mining/Information Retrieval"
     ],
-    "Location": "Rome, Italy",
-    "Start Date": "Nov 09 2026",
-    "End Date": "Nov 11 2026",
+    "Location": "International Convention Centre Sydney, Sydney, Australia",
+    "Start Date": "Nov 01 2027",
+    "End Date": "Nov 05 2027",
     "Abstract Deadline": "2026-05-16T23:59:59-12:00",
     "Submission Deadline": "2026-05-23T23:59:59-12:00",
     "Notification": "",
@@ -10537,6 +10524,19 @@
     "link": "https://mdm2027.github.io/index.html"
   },
   {
+    "name": "SIGKDD 2026 - 2nd round of 2 total rounds",
+    "sub": [
+      "Database/Data Mining/Information Retrieval"
+    ],
+    "Location": "San Jose, California, USA",
+    "Start Date": "Aug 01 2027",
+    "End Date": "Aug 05 2027",
+    "Abstract Deadline": "2027-01-18T23:59:59-12:00",
+    "Submission Deadline": "2027-01-25T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://kdd2026.kdd.org/"
+  },
+  {
     "name": "USENIX Security 2026 - Cycle 2 Deadline",
     "sub": [
       "Network and System Security",
@@ -12918,7 +12918,7 @@
       "Computing Theory"
     ],
     "Location": "Lucca, Italy",
-    "Start Date": "Sep 06 2027",
+    "Start Date": "Sep 07 2027",
     "End Date": "Sep 10 2027",
     "Abstract Deadline": "",
     "Submission Deadline": "",
@@ -13463,6 +13463,19 @@
     "Submission Deadline": "",
     "Notification": "",
     "link": "https://phmconf.org"
+  },
+  {
+    "name": "ICPR 2028 - Preliminary CFP lists paper submission deadline as January 2028 (exact date TBD)",
+    "sub": [
+      "Artificial Intelligence"
+    ],
+    "Location": "Sydney, Australia",
+    "Start Date": "Aug 20 2028",
+    "End Date": "Aug 24 2028",
+    "Abstract Deadline": "",
+    "Submission Deadline": "",
+    "Notification": "",
+    "link": "https://icpr2028.org/"
   },
   {
     "name": "ICR’27",
@@ -14822,6 +14835,19 @@
     "Submission Deadline": "",
     "Notification": "",
     "link": "https://wiopt2026.github.io"
+  },
+  {
+    "name": "WISE 2027",
+    "sub": [
+      "Database/Data Mining/Information Retrieval"
+    ],
+    "Location": "Hangzhou, China",
+    "Start Date": "Nov 01 2027",
+    "End Date": "Nov 05 2027",
+    "Abstract Deadline": "",
+    "Submission Deadline": "",
+    "Notification": "",
+    "link": "https://www.wise-conferences.org/2027/index.html"
   },
   {
     "name": "WISE2026",
