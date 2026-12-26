@@ -1638,19 +1638,6 @@
     "link": ""
   },
   {
-    "name": "CoNLL 2026",
-    "sub": [
-      "Artificial Intelligence"
-    ],
-    "Location": "San Diego, California, United States",
-    "Start Date": "Jul 03 2026",
-    "End Date": "Jul 04 2026",
-    "Abstract Deadline": "",
-    "Submission Deadline": "2026-02-19T23:59:59-12:00",
-    "Notification": "",
-    "link": "https://www.conll.org/"
-  },
-  {
     "name": "SOUPS 2026 - Mandatory paper registration with title and abstract",
     "sub": [
       "Network and System Security"
@@ -2248,9 +2235,9 @@
     "sub": [
       "Graphics"
     ],
-    "Location": "Kobe, Japan",
-    "Start Date": "Oct 11 2027",
-    "End Date": "Oct 15 2027",
+    "Location": "Bari, Italy",
+    "Start Date": "Oct 07 2026",
+    "End Date": "Oct 09 2026",
     "Abstract Deadline": "2026-03-09T23:59:59-12:00",
     "Submission Deadline": "2026-03-16T23:59:59-12:00",
     "Notification": "",
@@ -4620,9 +4607,9 @@
     "sub": [
       "Artificial Intelligence"
     ],
-    "Location": "Lancaster, UK",
-    "Start Date": "Nov 23 2026",
-    "End Date": "Nov 26 2026",
+    "Location": "Bath, UK",
+    "Start Date": "Sep 13 2027",
+    "End Date": "Sep 16 2027",
     "Abstract Deadline": "2026-05-22T23:59:59-12:00",
     "Submission Deadline": "2026-05-29T23:59:59-12:00",
     "Notification": "",
@@ -11720,6 +11707,19 @@
     "link": "http://ic-icc.cn/2027/index.php"
   },
   {
+    "name": "ISMAR 2027 - Tentative deadlines",
+    "sub": [
+      "Graphics"
+    ],
+    "Location": "Kobe, Japan",
+    "Start Date": "Oct 11 2027",
+    "End Date": "Oct 15 2027",
+    "Abstract Deadline": "2027-03-08T23:59:59-12:00",
+    "Submission Deadline": "2027-03-15T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://www.ieeeismar.net/2027/"
+  },
+  {
     "name": "ICANN 2026",
     "sub": [
       "Artificial Intelligence"
@@ -11731,6 +11731,19 @@
     "Submission Deadline": "2027-03-16T23:59:59-12:00",
     "Notification": "",
     "link": "https://e-nns.org/icann2026/"
+  },
+  {
+    "name": "CoNLL 2026",
+    "sub": [
+      "Artificial Intelligence"
+    ],
+    "Location": "Kyoto, Japan",
+    "Start Date": "Aug 18 2027",
+    "End Date": "Aug 19 2027",
+    "Abstract Deadline": "",
+    "Submission Deadline": "2027-03-18T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://www.conll.org/"
   },
   {
     "name": "MoDELS 2026",
@@ -11861,6 +11874,19 @@
     "Submission Deadline": "Apr 05 2027",
     "Notification": "",
     "link": ""
+  },
+  {
+    "name": "EMNLP 2027 - ARR Submission",
+    "sub": [
+      "Artificial Intelligence"
+    ],
+    "Location": "Barceló Maya Riviera, Mexico",
+    "Start Date": "Nov 02 2027",
+    "End Date": "Nov 07 2027",
+    "Abstract Deadline": "",
+    "Submission Deadline": "2027-04-05T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://2027.emnlp.org/"
   },
   {
     "name": "IMC 2027 - Cycle 1; rebuttal period January 26-February 2, 2027",
