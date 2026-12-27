@@ -2787,9 +2787,9 @@
     "sub": [
       "Computer Architecture/Parallel Programming/Storage Technology"
     ],
-    "Location": "Brussels, Belgium",
-    "Start Date": "Jul 27 2026",
-    "End Date": "Jul 30 2026",
+    "Location": "Jeju, Republic of Korea",
+    "Start Date": "Aug 05 2027",
+    "End Date": "Aug 08 2027",
     "Abstract Deadline": "2026-04-03T23:59:59-12:00",
     "Submission Deadline": "2026-04-10T23:59:59-12:00",
     "Notification": "",
@@ -8530,20 +8530,6 @@
     "link": ""
   },
   {
-    "name": "ICCC 2026",
-    "sub": [
-      "Wireless/Communication",
-      "Security & Privacy"
-    ],
-    "Location": "New Delhi, India",
-    "Start Date": "Nov 25 2026",
-    "End Date": "",
-    "Abstract Deadline": "",
-    "Submission Deadline": "Nov 05 2026",
-    "Notification": "",
-    "link": ""
-  },
-  {
     "name": "ICCFN 2026",
     "sub": [
       "Security & Privacy",
@@ -9919,19 +9905,6 @@
     "link": "https://2026.ieeeicme.org/"
   },
   {
-    "name": "ISIT 2026",
-    "sub": [
-      "Computing Theory"
-    ],
-    "Location": "Sorrento, Italy",
-    "Start Date": "Jun 27 2027",
-    "End Date": "Jul 02 2027",
-    "Abstract Deadline": "",
-    "Submission Deadline": "2027-01-10T23:59:59-12:00",
-    "Notification": "",
-    "link": "https://2026.ieee-isit.org/"
-  },
-  {
     "name": "IJCAI 2027 - Separate satellite event: August 15-17, 2027, Hengqin, China",
     "sub": [
       "Artificial Intelligence"
@@ -10183,6 +10156,19 @@
     "Submission Deadline": "2027-01-15T23:59:59-12:00",
     "Notification": "",
     "link": "https://saiconference.com/IntelliSys"
+  },
+  {
+    "name": "ISIT 2026",
+    "sub": [
+      "Computing Theory"
+    ],
+    "Location": "Sorrento, Italy",
+    "Start Date": "Jun 27 2027",
+    "End Date": "Jul 02 2027",
+    "Abstract Deadline": "",
+    "Submission Deadline": "2027-01-15T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://2026.ieee-isit.org/"
   },
   {
     "name": "SAI Computing Conference 2027",
@@ -11120,6 +11106,20 @@
     "link": ""
   },
   {
+    "name": "ICCC 2026",
+    "sub": [
+      "Wireless/Communication",
+      "Security & Privacy"
+    ],
+    "Location": "Kraków, Poland",
+    "Start Date": "Jun 02 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Feb 15 2027",
+    "Notification": "",
+    "link": ""
+  },
+  {
     "name": "MobileHCI 2027",
     "sub": [
       "Computer–Human Interaction"
@@ -11373,9 +11373,9 @@
     "sub": [
       "Database/Data Mining/Information Retrieval"
     ],
-    "Location": "Athens, Greece",
-    "Start Date": "Aug 23 2027",
-    "End Date": "Aug 27 2027",
+    "Location": "Marrakech, Morocco",
+    "Start Date": "Aug 28 2028",
+    "End Date": "Sep 01 2028",
     "Abstract Deadline": "2027-02-25T17:00:00+00:00",
     "Submission Deadline": "2027-03-01T17:00:00+00:00",
     "Notification": "",
