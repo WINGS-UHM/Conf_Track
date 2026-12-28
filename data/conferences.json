@@ -2547,32 +2547,6 @@
     "link": "http://iswcs.org/iswcs2026"
   },
   {
-    "name": "CODES+ISSS 2026",
-    "sub": [
-      "Computer Architecture/Parallel Programming/Storage Technology"
-    ],
-    "Location": "Barcelona, Spain",
-    "Start Date": "Oct 04 2026",
-    "End Date": "Oct 09 2026",
-    "Abstract Deadline": "2026-03-23T23:59:59-12:00",
-    "Submission Deadline": "2026-03-30T23:59:59-12:00",
-    "Notification": "",
-    "link": "https://esweek.org/codes_isss_cfp/"
-  },
-  {
-    "name": "EMSOFT 2026",
-    "sub": [
-      "Interdiscipline/Mixture/Emerging"
-    ],
-    "Location": "Barcelona, Spain",
-    "Start Date": "Oct 05 2026",
-    "End Date": "Oct 07 2026",
-    "Abstract Deadline": "2026-03-23T23:59:59-12:00",
-    "Submission Deadline": "2026-03-30T23:59:59-12:00",
-    "Notification": "",
-    "link": "https://esweek.org/emsoft/"
-  },
-  {
     "name": "CLPSC2026",
     "sub": [
       "Security & Privacy"
@@ -3846,9 +3820,9 @@
     "sub": [
       "Computer Architecture/Parallel Programming/Storage Technology"
     ],
-    "Location": "Alexandria, Virginia, USA",
-    "Start Date": "Sep 23 2026",
-    "End Date": "Sep 25 2026",
+    "Location": "Rennes, France",
+    "Start Date": "Sep 21 2027",
+    "End Date": "Sep 24 2027",
     "Abstract Deadline": "2026-05-07T23:59:59-12:00",
     "Submission Deadline": "2026-05-07T23:59:59-12:00",
     "Notification": "",
@@ -11225,6 +11199,19 @@
     "link": ""
   },
   {
+    "name": "ECSCW 2027 - Conference papers",
+    "sub": [
+      "Computer–Human Interaction"
+    ],
+    "Location": "Limassol, Cyprus",
+    "Start Date": "Jul 05 2027",
+    "End Date": "Jul 09 2027",
+    "Abstract Deadline": "",
+    "Submission Deadline": "2027-02-24T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://ecscw.eusset.eu/2027/"
+  },
+  {
     "name": "MICCAI 2026",
     "sub": [
       "Interdiscipline/Mixture/Emerging"
@@ -11796,6 +11783,32 @@
     "Submission Deadline": "Mar 30 2027",
     "Notification": "",
     "link": ""
+  },
+  {
+    "name": "CODES+ISSS 2026",
+    "sub": [
+      "Computer Architecture/Parallel Programming/Storage Technology"
+    ],
+    "Location": "Long Beach, California, USA",
+    "Start Date": "Oct 10 2027",
+    "End Date": "Oct 15 2027",
+    "Abstract Deadline": "2027-03-22T23:59:59-12:00",
+    "Submission Deadline": "2027-03-29T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://esweek.org/codes_isss_cfp/"
+  },
+  {
+    "name": "EMSOFT 2026",
+    "sub": [
+      "Interdiscipline/Mixture/Emerging"
+    ],
+    "Location": "Long Beach, California, USA",
+    "Start Date": "Oct 10 2027",
+    "End Date": "Oct 15 2027",
+    "Abstract Deadline": "2027-03-22T23:59:59-12:00",
+    "Submission Deadline": "2027-03-29T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://esweek.org/emsoft/"
   },
   {
     "name": "APF27",
@@ -12643,8 +12656,8 @@
     "sub": [
       "Uncategorized"
     ],
-    "Location": "Arlington, VA",
-    "Start Date": "Jun 30 2025",
+    "Location": "Singapore",
+    "Start Date": "Jun 29 2027",
     "End Date": "",
     "Abstract Deadline": "",
     "Submission Deadline": "",
@@ -13068,19 +13081,6 @@
     "Submission Deadline": "",
     "Notification": "",
     "link": "https://easychair.org/conferences?conf=bdsc2026"
-  },
-  {
-    "name": "ECSCW 2027",
-    "sub": [
-      "Computer–Human Interaction"
-    ],
-    "Location": "Limassol, Cyprus",
-    "Start Date": "Jul 05 2027",
-    "End Date": "Jul 09 2027",
-    "Abstract Deadline": "",
-    "Submission Deadline": "",
-    "Notification": "",
-    "link": "https://ecscw.eusset.eu/2027/"
   },
   {
     "name": "ECTI-CON 2026",
