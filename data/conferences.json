@@ -1677,20 +1677,6 @@
     "link": "https://www.discotec.org/2026/forte"
   },
   {
-    "name": "TDI 2026",
-    "sub": [
-      "Security and Privacy",
-      "Security & Privacy"
-    ],
-    "Location": "Verona, Italy",
-    "Start Date": "Apr 20 2026",
-    "End Date": "",
-    "Abstract Deadline": "",
-    "Submission Deadline": "Feb 22 2026",
-    "Notification": "",
-    "link": ""
-  },
-  {
     "name": "ICCCDA 2026",
     "sub": [
       "Security & Privacy"
@@ -2144,9 +2130,9 @@
     "sub": [
       "Computer Architecture/Parallel Programming/Storage Technology"
     ],
-    "Location": "Pisa, Italy",
-    "Start Date": "Aug 26 2026",
-    "End Date": "Aug 28 2026",
+    "Location": "Groningen, Netherlands",
+    "Start Date": "Aug 23 2027",
+    "End Date": "Aug 27 2027",
     "Abstract Deadline": "2026-03-06T23:59:59-12:00",
     "Submission Deadline": "2026-03-13T23:59:59-12:00",
     "Notification": "",
@@ -9655,32 +9641,6 @@
     "link": "https://2027.naacl.org/"
   },
   {
-    "name": "ICCAR 2027",
-    "sub": [
-      "Wireless/Communication"
-    ],
-    "Location": "Nanchang, China",
-    "Start Date": "Apr 23 2027",
-    "End Date": "",
-    "Abstract Deadline": "",
-    "Submission Deadline": "Dec 25 2026",
-    "Notification": "",
-    "link": ""
-  },
-  {
-    "name": "ICMLC 2027",
-    "sub": [
-      "Network System"
-    ],
-    "Location": "Hong Kong, China",
-    "Start Date": "Feb 26 2027",
-    "End Date": "",
-    "Abstract Deadline": "",
-    "Submission Deadline": "Dec 25 2026",
-    "Notification": "",
-    "link": ""
-  },
-  {
     "name": "ICSIM 2027",
     "sub": [
       "Wireless/Communication"
@@ -10018,6 +9978,19 @@
     ],
     "Location": "Ankara, Turkey",
     "Start Date": "Apr 16 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Jan 15 2027",
+    "Notification": "",
+    "link": ""
+  },
+  {
+    "name": "ICMLC 2027",
+    "sub": [
+      "Network System"
+    ],
+    "Location": "Hong Kong, China",
+    "Start Date": "Feb 26 2027",
     "End Date": "",
     "Abstract Deadline": "",
     "Submission Deadline": "Jan 15 2027",
@@ -10406,6 +10379,19 @@
     "link": ""
   },
   {
+    "name": "ICCAR 2027",
+    "sub": [
+      "Wireless/Communication"
+    ],
+    "Location": "Nanchang, China",
+    "Start Date": "Apr 23 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Jan 25 2027",
+    "Notification": "",
+    "link": ""
+  },
+  {
     "name": "ICET 2027",
     "sub": [
       "Wireless/Communication"
@@ -10415,6 +10401,19 @@
     "End Date": "",
     "Abstract Deadline": "",
     "Submission Deadline": "Jan 25 2027",
+    "Notification": "",
+    "link": ""
+  },
+  {
+    "name": "NEXGRID2K27",
+    "sub": [
+      "Network System"
+    ],
+    "Location": "Visakhapatnam, India",
+    "Start Date": "Mar 15 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Jan 26 2027",
     "Notification": "",
     "link": ""
   },
@@ -11094,6 +11093,20 @@
     "link": ""
   },
   {
+    "name": "TDI 2026",
+    "sub": [
+      "Security and Privacy",
+      "Security & Privacy"
+    ],
+    "Location": "Edinburgh, UK",
+    "Start Date": "Jun 21 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Feb 15 2027",
+    "Notification": "",
+    "link": ""
+  },
+  {
     "name": "MobileHCI 2027",
     "sub": [
       "Computer–Human Interaction"
@@ -11297,6 +11310,19 @@
     ],
     "Location": "Manila city, Philippines",
     "Start Date": "Apr 08 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Feb 28 2027",
+    "Notification": "",
+    "link": ""
+  },
+  {
+    "name": "IEEE DSC 2027",
+    "sub": [
+      "Security & Privacy"
+    ],
+    "Location": "Edinburgh, UK",
+    "Start Date": "Sep 01 2027",
     "End Date": "",
     "Abstract Deadline": "",
     "Submission Deadline": "Feb 28 2027",
@@ -11850,6 +11876,19 @@
     "link": "https://ieeevis.org/year/2027/welcome/"
   },
   {
+    "name": "SciSec 2027",
+    "sub": [
+      "Security & Privacy"
+    ],
+    "Location": "Gjøvik, Norway",
+    "Start Date": "Jun 22 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Apr 02 2027",
+    "Notification": "",
+    "link": ""
+  },
+  {
     "name": "SC 2026",
     "sub": [
       "Computer Architecture/Parallel Programming/Storage Technology"
@@ -11968,6 +12007,19 @@
     "link": "https://ijcb2026.ieee-biometrics.org/"
   },
   {
+    "name": "mobile4medicine-27",
+    "sub": [
+      "Wireless/Communication"
+    ],
+    "Location": "Istanbul, Turkey",
+    "Start Date": "Jul 27 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Apr 11 2027",
+    "Notification": "",
+    "link": ""
+  },
+  {
     "name": "SSTD 2027 - Round 1; Regular research papers; extended from November 29 / December 6, 2026; notification January 2027 (TBD)",
     "sub": [
       "Database/Data Mining/Information Retrieval"
@@ -12019,6 +12071,19 @@
     "Submission Deadline": "2027-04-15T23:59:59-12:00",
     "Notification": "",
     "link": "https://securecomm.eai-conferences.org/2027/"
+  },
+  {
+    "name": "DocEng '27",
+    "sub": [
+      "Security & Privacy"
+    ],
+    "Location": "Calgary, Canada",
+    "Start Date": "Aug 24 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Apr 20 2027",
+    "Notification": "",
+    "link": ""
   },
   {
     "name": "CCS 2027 - Cycle 1",
