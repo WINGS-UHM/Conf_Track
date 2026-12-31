@@ -1573,19 +1573,6 @@
     "link": "https://spmconf2026.github.io/"
   },
   {
-    "name": "PODC 2026",
-    "sub": [
-      "Computer Architecture/Parallel Programming/Storage Technology"
-    ],
-    "Location": "Egham, England",
-    "Start Date": "Jul 07 2026",
-    "End Date": "Jul 09 2026",
-    "Abstract Deadline": "2026-02-11T23:59:59-12:00",
-    "Submission Deadline": "2026-02-16T23:59:59-12:00",
-    "Notification": "",
-    "link": "https://www.podc.org/podc2026/"
-  },
-  {
     "name": "DIMVA 2026 - Cycle 1 submission deadline",
     "sub": [
       "Network and System Security"
@@ -2321,32 +2308,6 @@
     "Submission Deadline": "Mar 23 2026",
     "Notification": "",
     "link": ""
-  },
-  {
-    "name": "Cloud 2026",
-    "sub": [
-      "Interdiscipline/Mixture/Emerging"
-    ],
-    "Location": "Sydney, Australia",
-    "Start Date": "Jul 13 2026",
-    "End Date": "Jul 17 2026",
-    "Abstract Deadline": "",
-    "Submission Deadline": "2026-03-22T23:00:00-12:00",
-    "Notification": "",
-    "link": "https://services.conferences.computer.org/2026/cloud/"
-  },
-  {
-    "name": "ICWS 2026",
-    "sub": [
-      "Software Engineering/Operating System/Programming Language Design"
-    ],
-    "Location": "Sydney, Australia",
-    "Start Date": "Jul 13 2026",
-    "End Date": "Jul 18 2026",
-    "Abstract Deadline": "",
-    "Submission Deadline": "2026-03-22T23:59:59-12:00",
-    "Notification": "",
-    "link": "https://services.conferences.computer.org/2026/icws-2026/"
   },
   {
     "name": "ISBRA 2026 - Extended submission deadline",
@@ -3325,19 +3286,6 @@
     "link": "https://cyprusconferences.org/issre2026/"
   },
   {
-    "name": "ITC 2026",
-    "sub": [
-      "Computer Architecture/Parallel Programming/Storage Technology"
-    ],
-    "Location": "Grand Hyatt San Antonio Riverwalk, TX, USA",
-    "Start Date": "Oct 11 2026",
-    "End Date": "Oct 16 2026",
-    "Abstract Deadline": "2026-03-20T23:59:59-12:00",
-    "Submission Deadline": "2026-04-24T23:59:59-12:00",
-    "Notification": "",
-    "link": "https://www.itctestweek.org/"
-  },
-  {
     "name": "AISEC 2026",
     "sub": [
       "Security & Privacy"
@@ -3647,9 +3595,9 @@
     "sub": [
       "Computer Architecture/Parallel Programming/Storage Technology"
     ],
-    "Location": "Singapore",
-    "Start Date": "Sep 29 2026",
-    "End Date": "Oct 01 2026",
+    "Location": "Sapporo, Japan",
+    "Start Date": "Sep 13 2027",
+    "End Date": "Sep 17 2027",
     "Abstract Deadline": "2026-04-24T23:59:59-12:00",
     "Submission Deadline": "2026-05-01T23:59:59-12:00",
     "Notification": "",
@@ -3859,7 +3807,7 @@
       "Computer Architecture/Parallel Programming/Storage Technology",
       "Network and System Security"
     ],
-    "Location": "Santa Clara University, CA, USA",
+    "Location": "Duke University, Durham, North Carolina, USA",
     "Start Date": "Oct 13 2026",
     "End Date": "Oct 16 2026",
     "Abstract Deadline": "2026-05-08T23:59:59-12:00",
@@ -7754,19 +7702,6 @@
     "link": ""
   },
   {
-    "name": "ISPA 2026",
-    "sub": [
-      "Computer Architecture/Parallel Programming/Storage Technology"
-    ],
-    "Location": "Kuala Lumpur, Malaysia",
-    "Start Date": "Dec 27 2026",
-    "End Date": "Dec 30 2026",
-    "Abstract Deadline": "",
-    "Submission Deadline": "2026-09-30T23:59:59-12:00",
-    "Notification": "",
-    "link": "https://ieee-ai-for-science.org/2026/ispa/"
-  },
-  {
     "name": "VMCAI 2027 - Paper Registration",
     "sub": [
       "Software Engineering/Operating System/Programming Language Design"
@@ -8118,6 +8053,19 @@
     "Submission Deadline": "2026-10-15T23:59:59-12:00",
     "Notification": "",
     "link": "https://etaps.org/2027"
+  },
+  {
+    "name": "ISPA 2026",
+    "sub": [
+      "Computer Architecture/Parallel Programming/Storage Technology"
+    ],
+    "Location": "Kuala Lumpur, Malaysia",
+    "Start Date": "Dec 27 2026",
+    "End Date": "Dec 31 2026",
+    "Abstract Deadline": "",
+    "Submission Deadline": "2026-10-15T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://ieee-ai-for-science.org/2026/ispa/"
   },
   {
     "name": "PODS 2027 - Second Submission Cycle",
@@ -9667,19 +9615,6 @@
     "link": ""
   },
   {
-    "name": "ICDIP 2027",
-    "sub": [
-      "Wireless/Communication"
-    ],
-    "Location": "Beijing, China",
-    "Start Date": "Apr 16 2027",
-    "End Date": "",
-    "Abstract Deadline": "",
-    "Submission Deadline": "Dec 30 2026",
-    "Notification": "",
-    "link": ""
-  },
-  {
     "name": "ICECRF-2027",
     "sub": [
       "Security & Privacy"
@@ -10827,6 +10762,19 @@
     "link": "https://interact2027.org/"
   },
   {
+    "name": "JCC 2027 - Regular research papers",
+    "sub": [
+      "Computer Architecture/Parallel Programming/Storage Technology"
+    ],
+    "Location": "Oxford Brookes University, Oxford, UK",
+    "Start Date": "Jun 08 2027",
+    "End Date": "Jun 11 2027",
+    "Abstract Deadline": "2027-01-25T23:59:59-12:00",
+    "Submission Deadline": "2027-02-01T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://ieee-cisose-congress.org/2027/jcc/"
+  },
+  {
     "name": "SIGCOMM 2026",
     "sub": [
       "Network System",
@@ -11000,6 +10948,19 @@
     "link": "https://spmconf2027.github.io/"
   },
   {
+    "name": "PODC 2026",
+    "sub": [
+      "Computer Architecture/Parallel Programming/Storage Technology"
+    ],
+    "Location": "Reykjavik University, Reykjavik, Iceland",
+    "Start Date": "Jun 21 2027",
+    "End Date": "Jun 25 2027",
+    "Abstract Deadline": "2027-02-02T23:59:59-12:00",
+    "Submission Deadline": "2027-02-08T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://www.podc.org/podc2026/"
+  },
+  {
     "name": "ICCSN 2026",
     "sub": [
       "Network System",
@@ -11093,6 +11054,19 @@
     "link": ""
   },
   {
+    "name": "ICDIP 2027",
+    "sub": [
+      "Wireless/Communication"
+    ],
+    "Location": "Beijing, China",
+    "Start Date": "Apr 16 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Feb 15 2027",
+    "Notification": "",
+    "link": ""
+  },
+  {
     "name": "TDI 2026",
     "sub": [
       "Security and Privacy",
@@ -11105,6 +11079,19 @@
     "Submission Deadline": "Feb 15 2027",
     "Notification": "",
     "link": ""
+  },
+  {
+    "name": "CHES 2027 - Schedule for TCHES Volume 2027/3 (final regular issue; Issue 4 submission cancelled; other dates tentative)",
+    "sub": [
+      "Network and System Security"
+    ],
+    "Location": "Cancún, Mexico",
+    "Start Date": "Sep 06 2027",
+    "End Date": "Sep 09 2027",
+    "Abstract Deadline": "",
+    "Submission Deadline": "2027-02-15T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://ches.iacr.org/2027/"
   },
   {
     "name": "MobileHCI 2027",
@@ -11590,6 +11577,32 @@
     "link": "https://conf.researchr.org/home/RE-2027"
   },
   {
+    "name": "Cloud 2026",
+    "sub": [
+      "Interdiscipline/Mixture/Emerging"
+    ],
+    "Location": "Abu Dhabi, UAE",
+    "Start Date": "Jul 05 2027",
+    "End Date": "Jul 09 2027",
+    "Abstract Deadline": "",
+    "Submission Deadline": "2027-03-03T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://services.conferences.computer.org/2026/cloud/"
+  },
+  {
+    "name": "ICWS 2026",
+    "sub": [
+      "Software Engineering/Operating System/Programming Language Design"
+    ],
+    "Location": "Abu Dhabi, UAE",
+    "Start Date": "Jul 05 2027",
+    "End Date": "Jul 09 2027",
+    "Abstract Deadline": "",
+    "Submission Deadline": "2027-03-03T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://services.conferences.computer.org/2026/icws-2026/"
+  },
+  {
     "name": "MLET 2027",
     "sub": [
       "Security & Privacy"
@@ -12007,6 +12020,19 @@
     "link": "https://ijcb2026.ieee-biometrics.org/"
   },
   {
+    "name": "ITC 2026",
+    "sub": [
+      "Computer Architecture/Parallel Programming/Storage Technology"
+    ],
+    "Location": "Grand Hyatt San Antonio Riverwalk, TX, USA",
+    "Start Date": "Oct 10 2027",
+    "End Date": "Oct 15 2027",
+    "Abstract Deadline": "2027-03-05T23:59:59-12:00",
+    "Submission Deadline": "2027-04-09T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://www.itctestweek.org/"
+  },
+  {
     "name": "mobile4medicine-27",
     "sub": [
       "Wireless/Communication"
@@ -12126,6 +12152,19 @@
     "Submission Deadline": "2027-04-20T23:59:59-12:00",
     "Notification": "",
     "link": "https://www.esorics2027.org/"
+  },
+  {
+    "name": "QRS 2027",
+    "sub": [
+      "Software Engineering/Operating System/Programming Language Design"
+    ],
+    "Location": "Paris, France",
+    "Start Date": "Jul 20 2027",
+    "End Date": "Jul 22 2027",
+    "Abstract Deadline": "2027-04-06T23:59:59-12:00",
+    "Submission Deadline": "2027-04-20T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://qrs27.techconf.org/"
   },
   {
     "name": "ICICSP 2027",
