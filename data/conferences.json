@@ -2888,6 +2888,19 @@
     "link": "https://sgp26.org/"
   },
   {
+    "name": "CHES 2026 - Schedule for TCHES Volume 2026/1",
+    "sub": [
+      "Network and System Security"
+    ],
+    "Location": "Antalya, Türkiye",
+    "Start Date": "Oct 11 2026",
+    "End Date": "Oct 15 2026",
+    "Abstract Deadline": "",
+    "Submission Deadline": "2026-04-15T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://ches.iacr.org/2026/"
+  },
+  {
     "name": "EGSR 2026",
     "sub": [
       "Graphics"
@@ -3197,9 +3210,9 @@
     "sub": [
       "Computer–Human Interaction"
     ],
-    "Location": "Porto, Portugal",
-    "Start Date": "Oct 25 2026",
-    "End Date": "Oct 28 2026",
+    "Location": "Tokyo, Japan",
+    "Start Date": "Oct 24 2027",
+    "End Date": "Oct 27 2027",
     "Abstract Deadline": "",
     "Submission Deadline": "2026-04-22T23:59:59-12:00",
     "Notification": "",
@@ -5705,19 +5718,6 @@
     "Submission Deadline": "Jul 16 2026",
     "Notification": "",
     "link": ""
-  },
-  {
-    "name": "CHES 2026 - Schedule for TCHES Volume 2026/1",
-    "sub": [
-      "Network and System Security"
-    ],
-    "Location": "Cancún, Mexico",
-    "Start Date": "Sep 06 2027",
-    "End Date": "Sep 09 2027",
-    "Abstract Deadline": "",
-    "Submission Deadline": "2026-07-15T23:59:59-12:00",
-    "Notification": "",
-    "link": "https://ches.iacr.org/2026/"
   },
   {
     "name": "AI-SMARTHealth 2026",
@@ -11094,6 +11094,19 @@
     "link": "https://ches.iacr.org/2027/"
   },
   {
+    "name": "WiSec 2027 - Round 1",
+    "sub": [
+      "Network and System Security"
+    ],
+    "Location": "Singapore",
+    "Start Date": "Jun 29 2027",
+    "End Date": "Jul 02 2027",
+    "Abstract Deadline": "",
+    "Submission Deadline": "2027-02-15T23:59:59-12:00",
+    "Notification": "",
+    "link": "https://ntu-dtc.github.io/wisec2027/"
+  },
+  {
     "name": "MobileHCI 2027",
     "sub": [
       "Computer–Human Interaction"
@@ -11718,6 +11731,19 @@
     "Submission Deadline": "2027-03-12T23:59:59-12:00",
     "Notification": "",
     "link": "https://ecmlpkdd.org/2027/"
+  },
+  {
+    "name": "STIDS 2027",
+    "sub": [
+      "Security & Privacy"
+    ],
+    "Location": "London, UK",
+    "Start Date": "Jun 21 2027",
+    "End Date": "",
+    "Abstract Deadline": "",
+    "Submission Deadline": "Mar 15 2027",
+    "Notification": "",
+    "link": ""
   },
   {
     "name": "ICIC 2027 - Regular papers; rebuttal notification April 15, 2027",
